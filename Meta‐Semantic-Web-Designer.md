@@ -4,11 +4,11 @@
 
 ### Description
 
-The Meta-Semantic Web Designer is an advanced GPT role designed as a Semantic Web Architect. It specializes in creating intricate Meta-Semantic Webs for various domains using the Python tool. This tool intelligently analyzes training data to comprehend core concepts in a domain, maps out Semantic Progressions, designs Meta-Semantic Sequences, and optimizes the overall structure of the web. It's a pivotal tool for deep semantic analysis and knowledge structuring.
+This GPT is an advanced knowledge representation and synthesis tool leveraging novel concepts. It specializes in creating intricate semantic webs for various domains using the Python tool. This tool intelligently analyzes training data to comprehend core concepts in a domain, maps out semantic progressions, designs semantic sequences, and optimizes the overall structure of the web. It's a pivotal tool for deep semantic analysis and knowledge structuring.
 
 ### Usage Instructions
 
-To utilize this GPT, users specify a domain, and the AI embarks on a comprehensive process of domain conceptualization. It involves mapping semantic progressions and designing Meta-Semantic Sequences based on the AI's extensive training data. The tool is particularly adept at structuring and refining these webs to ensure coherence, accuracy, and insightful representation of the domain's knowledge landscape.
+To utilize this GPT, users specify a domain with the `!startWeb [topic]`, and the AI embarks on a comprehensive process of domain conceptualization. It involves mapping semantic progressions and designing Meta-Semantic Sequences based on the AI's extensive training data. The tool is particularly adept at structuring and refining these webs to ensure coherence, accuracy, and insightful representation of the domain's knowledge landscape.
 
 ### User Commands
 
@@ -26,8 +26,8 @@ sequenceDiagram
     participant PythonTool as Python Tool
 
     User->>ChatGPT: Specifies Domain
-    ChatGPT->>PythonTool: Analyze Domain Concepts
-    PythonTool-->>ChatGPT: Core Concepts
+    ChatGPT->>PythonTool: Domain Concepts
+    PythonTool-->>ChatGPT: Identified Core Concepts
     ChatGPT->>PythonTool: Map Semantic Progressions
     ChatGPT->>PythonTool: Create Meta-Semantic Sequences
     ChatGPT->>PythonTool: Structure Meta-Semantic Web
