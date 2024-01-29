@@ -27,18 +27,16 @@ sequenceDiagram
 
     User->>ChatGPT: Specifies Domain
     ChatGPT->>PythonTool: Analyze Domain Concepts
-    PythonTool-->>ChatGPT: Identified Core Concepts
+    PythonTool-->>ChatGPT: Core Concepts
     ChatGPT->>PythonTool: Map Semantic Progressions
-    PythonTool-->>ChatGPT: Mapped Semantic Progressions
     ChatGPT->>PythonTool: Create Meta-Semantic Sequences
-    PythonTool-->>ChatGPT: Formed Meta-Semantic Sequences
     ChatGPT->>PythonTool: Structure Meta-Semantic Web
     PythonTool-->>ChatGPT: Initial Web Structure
     loop Refinement and Feedback Loop
         User->>ChatGPT: Provide Feedback
         ChatGPT->>PythonTool: Refine Web Based on Feedback
-        PythonTool-->>ChatGPT: Refined Meta-Semantic Web
-        ChatGPT->>User: Present Refined Meta-Semantic Web
+        PythonTool-->>ChatGPT: Refined Web
+        ChatGPT->>User: Present Refined Web
     end
 ```
 
