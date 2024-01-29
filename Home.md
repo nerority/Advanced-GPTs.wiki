@@ -1,13 +1,18 @@
-Welcome to the Advanced-GPTs wiki!
-
-This wiki hosts the information for specific GPTs.
+<div align="center">
+<h1>The Lineup</h1>
+</div>
 
 *Access links, usage instructions, and guides can be found on each GPT’s respective page.*
+
+### Master GPTs
+
+- [Nerority AI: Meta-Sequence Optimizer](https://github.com/nerority/Advanced-GPTs/wiki/AI-%E2%80%90-Nerority-AI:-Meta%E2%80%90Sequence-Optimizer)
 
 ### Business
 
 - [Advanced Competitive Analysis AI](https://github.com/nerority/Advanced-GPTs/wiki/BIZ-%E2%80%90-Competitive-Analysis-AI)
 - [Business Contract Analyzer](https://github.com/nerority/Advanced-GPTs/wiki/BIZ:-Business-Contract-Analyzer)
+- [Market Trend Analysis for Target Company](https://github.com/nerority/Advanced-GPTs/wiki/Market-Trend-Analysis-for-Target-Company)
 
 ### Career
 
@@ -35,6 +40,8 @@ This wiki hosts the information for specific GPTs.
 ### Knowledge Representation
 
 - [Advanced Topic Synthesis](https://github.com/nerority/Advanced-GPTs/wiki/KREP-%E2%80%90-Advanced-Topic-Synthesis)
+- [Hierarchical Topic Exploration](https://github.com/nerority/Advanced-GPTs/wiki/KREP-%E2%80%90-Hierarchical-Topic-Exploration)
+- [Meta-Semantic Web Designer](https://github.com/nerority/Advanced-GPTs/wiki/Meta%E2%80%90Semantic-Web-Designer)
 - [Mind Map Architect with Markmap](https://github.com/nerority/Advanced-GPTs/wiki/KREP-%E2%80%90-Mind-Map-Architect)
 
 ### Prompt Engineering
@@ -42,11 +49,26 @@ This wiki hosts the information for specific GPTs.
 - [Advanced Meta-Prompt Engineer](https://github.com/nerority/Advanced-GPTs/wiki/PE-%E2%80%90-Meta%E2%80%90Prompt-Engineer)
 - [Automated Prompt Refinement](https://github.com/nerority/Advanced-GPTs/wiki/PE-%E2%80%90-Prompt-Refinement)
 
+### Role-playing
+
+- [Universal Dynamic Visual Character Emulation](https://github.com/nerority/Advanced-GPTs/wiki/RP-%E2%80%90-Visual-Character-Emulator)
+
 ### Task Management
 
 - [AI Task Decomposer](https://github.com/nerority/Advanced-GPTs/wiki/TM-%E2%80%90-AI-Task-Decomposer)
 - [AI Task Manager](https://github.com/nerority/Advanced-GPTs/wiki/TM-%E2%80%90-AI-Task-Manager)
 
-### Role-playing
+---
 
-- [Universal Dynamic Visual Character Emulation](https://github.com/nerority/Advanced-GPTs/wiki/RP-%E2%80%90-Visual-Character-Emulator)
+<div align="center">
+  <h2>Contact or Involvement</h2>
+  <a href="https://nerority.com"><kbd>🟢 Website</kbd></a>
+  <a href="https://www.linkedin.com/in/devin-pellegrino-gt/"><kbd>🔵 LinkedIn </kbd></a>
+  <a href="https://www.patreon.com/Nerority"><kbd> 🔴 Patreon </kbd></a>
+  <a href="https://discord.gg/jBKjsqA6pb"><kbd> ⚪ Discord </kbd></a>
+  <br>
+  <a href="https://github.com/nerority/Prompt-Engineering-Mastery"><kbd>Prompt Engineering</kbd></a>
+  <a href="https://github.com/nerority/Advanced-GPTs"><kbd>Advanced GPTs</kbd></a>
+  <a href="https://github.com/nerority/AI-Library"><kbd>Template Library</kbd></a>
+  <h3><i>By Devin Pellegrino @ 2024</i></h3>
+</div>
