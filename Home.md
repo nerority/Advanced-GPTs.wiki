@@ -7,6 +7,7 @@
 ### Master GPTs
 
 - [Nerority AI: Meta-Sequence Optimizer](https://github.com/nerority/Advanced-GPTs/wiki/AI-%E2%80%90-Nerority-AI:-Meta%E2%80%90Sequence-Optimizer)
+- [Universal Prompt Classification & Optimization](https://chat.openai.com/g/g-Tm5lWIDub-anth-prompt-refiner)
 
 ### Business
 
