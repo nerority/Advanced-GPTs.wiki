@@ -53,5 +53,5 @@ sequenceDiagram
 ```
 
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/19bdd6a3-2851-40bc-ad74-67360691905c" width="60%" height="2000">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/bbae97aa-f59f-462f-a621-2da4218a9933" width="60%">
 </p>
