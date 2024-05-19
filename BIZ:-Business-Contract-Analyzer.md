@@ -16,10 +16,6 @@ To utilize the Business Contract Analyzer, users should upload the legal documen
 - `!advStart [specific interests]` - Launches an in-depth analysis focusing on areas specified by the user, such as particular clauses, legal risks, or obligations.
 - `!demo` - Demonstrates the tool's capabilities using synthesized data for a better understanding of its functionality.
 
-### Important Notes
-
-- **ENSURE the uploaded document shows DOCUMENT, and NOT PDF**. This workflow requires RAG to operate correctly and currently only a small amount of PDFs actually work properly with RAG.
-- If the workflow starts with a call to the python tool instead of a RAG search, thats how you know that PDF is unable to be vectorized or searched with RAG and this workflow will NOT work in that case. Doc and txt files work perfectly, you can use Adobe Acrobat to covert any pdf to a doc in about 3 seconds total.
 
 ### Workflow
 
