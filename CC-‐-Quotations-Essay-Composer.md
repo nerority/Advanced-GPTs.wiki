@@ -12,7 +12,6 @@ The real perk of this GPT is what you can do with it after the essay composition
 
 1. **Provide Essay Topic**: Start by giving the AI a specific topic or theme for your essay.
 2. **Wait for Planning and Compilation**: The AI will plan the essay structure and search for relevant quotes using its integrated tools.
-3. **Review and Interact**: Once the initial phase is complete, review the planned structure and provide any feedback or additional instructions if necessary.
 4. **Receive the Final Essay**: The AI will present a well-structured, markdown-formatted essay, complete with citations and a coherent narrative that ties the quotes together.
 
 ### User Commands
@@ -26,27 +25,25 @@ The real perk of this GPT is what you can do with it after the essay composition
 
 ```mermaid
 sequenceDiagram
-    participant User
-    participant ChatGPT
-    participant Browser
-    participant PythonTool as Python Tool
-
-    User->>ChatGPT: Provide Topic
-    ChatGPT->>PythonTool: Plan for Essay and Searches
-    PythonTool-->>ChatGPT: Structured Essay Outline & Search Strategy
-    ChatGPT->>Browser: Initiate Quote Compilation
-    Browser-->>PythonTool: List of Relevant Quotes
-    loop Essay Construction Loop
-        PythonTool->>PythonTool: Organize and Structure Quotes
-    end
-    PythonTool-->>ChatGPT: Draft Essay with Unformatted Citations
-    ChatGPT->>ChatGPT: Apply Markdown Formatting & Finalize Citations
-    ChatGPT->>User: Present Commands & Pause
-    Note over User, ChatGPT: User Reviews and Gives Command to Proceed
-    User->>ChatGPT: `G' to continue
-    ChatGPT->>User: Synthesize Final Coherent Essay in Markdown
+	participant User
+	participant ChatGPT
+	participant Browser as Browser Tool
+	participant Python as Python Tool
+	
+	User->>ChatGPT: Provide Topic
+	ChatGPT->>Python: Plan for Essay and Searches
+	ChatGPT->>Browser: Initiate Quote Compilation
+	Browser-->>Python: List of Relevant Quotes (synthesize max 12 quotes total)
+	Python->>Python: Organize and Structure Quotes and Dataframe
+	Python-->>ChatGPT: Structured Quote Dataframe
+	ChatGPT->>Python: Orchestrate Coherent Essay from Quotes
+	Python->>Python: Form Coherent Essay
+	Python-->>ChatGPT: Coherent Essay
+	ChatGPT->>User: Synthesize Final Coherent Essay in Markdown
 ```
 
+### Example Usage
+
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/bda12263-9d0f-4559-b23f-eaedd57aed97" width="60%" height="1500">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/88a7369a-cd44-42a7-886b-5b6ff4e5caf6" width="60%">
 </p>
