@@ -19,14 +19,6 @@ Works best for documents with coherent structure, and will dive into each sectio
 - `!start` - Initiates workflow based on user uploaded document.
 - `!demo` - Demonstrates the workflow with synthesized data
 - `!continue` - Continue the automated workflow.
-- `G` - Synthesize the final report outside of the python tool with well-formatted markdown
-- `R` - Restart the analysis with a new document.
-- `E` - End the current analysis session.
-
-### Important Notes
-
-- **ENSURE the uploaded document shows DOCUMENT, and NOT PDF**. This workflow requires RAG to operate correctly and currently only a small amount of PDFs actually work properly with RAG.
-- If the workflow starts with a call to the python tool instead of a RAG search, thats how you know that PDF is unable to be vectorized or searched with RAG and this workflow will NOT work in that case. Doc and txt files work perfectly, you can use Adobe Acrobat to covert any pdf to a doc in about 3 seconds total.
 
 ### Workflow
 
@@ -51,7 +43,8 @@ sequenceDiagram
     ChatGPT->>User: Present Final Report and Analysis
 ```
 
+### Example Usage
+
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/02e2d031-48ac-4b3f-b56a-fb2bf14443c3" width="45%" height="800">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/cbb597cd-2ce9-4104-b1db-ece0f00421c9" width="45%" height="800">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/62252953-136c-4645-ab53-2f309f399ed8" width="60%">
 </p>
