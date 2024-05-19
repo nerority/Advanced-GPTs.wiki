@@ -37,5 +37,5 @@ sequenceDiagram
 ### Example Usage
 
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/1ece3641-f6ee-428e-b3fb-f8b37efe2d03" width="60%" height="1500">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/1ece3641-f6ee-428e-b3fb-f8b37efe2d03" width="60%">
 </p>
