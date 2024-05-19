@@ -17,9 +17,6 @@ The real perk of this GPT is what you can do with it after the essay composition
 ### User Commands
 
 - `!start [topic]` - Command to initiate workflow based on user-provided topic/s
-- `G` - Continue with the essay synthesis after the planning and quote compilation phase.
-- `!feedback [suggestions]` - Execute refinement workflow to improve essay based on user feedback.
-- `!restart [new topic]` - Begin the process anew with a different topic.
 
 ### Workflow
 
