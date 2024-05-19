@@ -10,13 +10,17 @@ The Advanced Pedagogical Conversation AI is a sophisticated educational tool des
 
 To engage with this AI, users simply provide an AI-related topic of interest. The AI then initiates an in-depth conversation, breaking down complex concepts into understandable segments, supported by practical examples and case studies. Users can steer the conversation using specific commands, request deeper dives into subjects, change topics, or end the current workflow. The AI adapts its educational approach dynamically, integrating user feedback to refine its teaching strategy.
 
-### User Commands
+## User Commands
 
-- `!topic [educational topic]` - Initiates the workflow on a specified AI topic.
-- `!addTopic [educational topic]` - Integrates an additional topic into the ongoing discussion, enhancing the learning experience.
-- `!changeTopic [educational topic]` - Resets the current discussion and starts a new conversation based on the newly selected topic.
-- `D` - Triggers a deep dive into the current topic for more in-depth exploration.
-- `N` - Concludes the current educational workflow.
+### Starting Commands
+- `!topic [educational topic]` - Starts the workflow based on the user specified topic
+- `!demo` - demonstrate the workflow for the user
+- `!help` - direct to https://github.com/nerority/Advanced-GPTs and explain commands
+
+### Follow-up Commands
+- `!deep` - Deep Dive (Executes a new iteration of the workflow diving deeper into the current topic)
+- `!addTopic [educational topic]` - Add an additional topic to be integrated into the current topic workflow in a coherent manner
+- `!changeTopic [educational topic]` - Clears all current topics from the workflow and begins a new workflow based on the new user selected topic
 
 ### IMPORTANT NOTES
 
