@@ -43,4 +43,6 @@ sequenceDiagram
 
 ### Example Usage
 
-![market1](https://github.com/nerority/Advanced-GPTs/assets/80237923/590ff234-f689-4323-acac-fc4de37b3bc3)
+<p align="center">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/627d451e-c170-4564-ac73-7b56ad7aa2d8" width="60%" height="100%">
+</p>
