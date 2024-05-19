@@ -34,7 +34,8 @@ sequenceDiagram
     ChatGPT->>User: Recap and Exploration
 ```
 
+### Example Usage
+
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/eaad7d5d-4e33-4fef-8584-34c6ef11a16c" width="40%" height="1500">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/27e35f2c-cecc-49f0-b949-433670ba53fc" width="40%" height="1500">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/1ece3641-f6ee-428e-b3fb-f8b37efe2d03" width="60%" height="1500">
 </p>
