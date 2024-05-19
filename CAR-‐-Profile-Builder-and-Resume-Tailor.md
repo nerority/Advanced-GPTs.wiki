@@ -20,58 +20,45 @@ After the first phase is complete, you should enter `C` and allow the workflow t
 
 - `!start` - Initiates the advanced workflow using your uploaded career documents.
 - `!demo` - Demonstrates the tool's capabilities using synthesized data.
-- `C` - Resumes the workflow from the last saved checkpoint, a handy feature considering the depth of analysis involved.
 - `G` - Generates the refined resume with elegant markdown formatting.
 - `!tailor [job description]` - Performs tailored resume optimization based on a job description you provide. Feed the tool a job description, and it will craft a resume that speaks directly to that role's needs.
 
-### Important Notes
-
-- **ENSURE the uploaded document shows DOCUMENT, and NOT PDF**. This workflow requires RAG to operate correctly and currently only a small amount of PDFs actually work properly with RAG.
-- If the workflow starts with a call to the python tool instead of a RAG search, thats how you know that PDF is unable to be vectorized or searched with RAG and this workflow will NOT work in that case. Doc and txt files work perfectly, you can use Adobe Acrobat to covert any pdf to a doc in about 3 seconds total.
 
 ### Workflow
 
 ```mermaid
 sequenceDiagram
-    participant User
-    participant ChatGPT
-    participant PythonTool as Python Tool
-    participant RAG as RAG Search
-    participant Browser as Browser Tool
-
-    User->>ChatGPT: Uploads Career Documents
-    ChatGPT->>RAG: Initial Comprehensive Profile Analysis
-    RAG-->>PythonTool: Extracted Career Information
-    PythonTool->>PythonTool: Profile Knowledge Distillation
-    PythonTool-->>ChatGPT: High-Level Profile
-    ChatGPT->>RAG: Detailed Experience Analysis
-    RAG-->>PythonTool: Search Results
-    PythonTool->>PythonTool: Detailed Experience Mapping
-    PythonTool-->>ChatGPT: Updated Profile
-    ChatGPT->>RAG: Comprehensive Skills Analysis
-    RAG-->>PythonTool: Search Results
-    PythonTool->>PythonTool: Detailed Skill Mapping
-    PythonTool->>PythonTool: Final Profile Synthesis, Save File
-    PythonTool-->>ChatGPT: Save Link
-    ChatGPT->>User: Present Link and Commands
-    note over User, ChatGPT: Pause for User Review
-
-    User->>ChatGPT: Resumes with 'C'
-    ChatGPT->>Browser: Job Market Research
-    Browser-->>PythonTool: Job Listings and Requirements
-    PythonTool->>PythonTool: Market Trend Synthesis
-    PythonTool-->>ChatGPT: Tailoring Strategy
-    ChatGPT->>PythonTool: Resume Crafting
-    PythonTool->>PythonTool: Save and Format Resume
-    PythonTool-->>ChatGPT: Save File
-    ChatGPT->>User: Presents Optimized Resume
-
-    note over User, ChatGPT: Resume Tailoring
-    note over User, ChatGPT: Use this step as a Repeatable Input
-    User->>ChatGPT: Start Tailoring with "!tailor [job desc]"
+		participant User
+		participant ChatGPT
+		participant RAG as RAG Search
+		participant Python as Python Tool
+		participant Browser as Browser Tool
+		
+		User->>ChatGPT: Uploads Career Documents
+		ChatGPT->>Python: Plan Workflow
+		Python-->>ChatGPT: Workflow Action Sequence
+		ChatGPT->>RAG: Initial Comprehensive Profile Analysis
+		RAG-->>Python: Career Information
+		Python->>PythonTool: High-Level Profile Knowledge Token Creation
+		PythonTool->>RAG: Detailed Experience Analysis
+		RAG-->>Python: Detailed Experience Mapping
+		PythonTool->>RAG: Comprehensive Skills Analysis
+		RAG-->>Python: Skill Mapping
+			%% Create Profile Dataframe
+		PythonTool->>PythonTool: Final Profile Dataframe
+		ChatGPT->>Browser: Job Market Research
+		Browser-->>Python: Research Results
+		Python->>Python: Synthesize Findings and Strategize
+		Python-->>ChatGPT: Findings and Strategy
+		ChatGPT->>Python: Manually Write the Full Tailored Resume
+		Python-->>ChatGPT: New Text for Tailored Resume
+		Python->>Python: Format Tailored Resume
+		Python-->>ChatGPT: Present Final Resume and Commands
+		ChatGPT->>User: Present Resume, Hotkeys
 ```
 
+### Example Usage
+
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/af8554ef-091f-41e3-9abc-2a1659c37efb" width="45%" height="600">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/cb06ee1e-7b9c-4caf-899a-99700ffbb96e" width="45%" height="600">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/a06ad866-de1e-4af4-9867-a5fd8bb4aa9a" width="45%" height="600">
 </p>
