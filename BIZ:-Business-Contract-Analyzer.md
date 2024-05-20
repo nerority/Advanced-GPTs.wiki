@@ -47,38 +47,6 @@ sequenceDiagram
     GPT->>User: Present Report Save and Commands
 ```
 
-### User Command Hotkeys
-
-**Commands**:
-- `!start`: Executes workflow based on user-uploaded document.
-- `!advStart [specific interests]`: Initiates an in-depth analysis for user-defined interests.
-- `!demo`: Demonstrates the complete workflow with synthesized data.
-- `!help`: Explains commands and directs users to [Nerority's GitHub](https://github.com/nerority/Advanced-GPTs) for usage instructions, help, feedback, and other custom GPTs by Nerority.
-
-### Workflow
-
-```mermaid
-sequenceDiagram
-    participant User
-    participant ChatGPT
-    participant RAG as RAG Search
-    participant Python as Python Tool
-
-    User->>ChatGPT: Uploads Contract Document
-    ChatGPT->>RAG: Conducts Initial Full Document Analysis
-    RAG-->>Python: Extracts Key Contractual Elements
-    Python->>Python: Develops a Strategy for Deep Analysis
-    Python-->>ChatGPT: Outlines Detailed Search Strategy
-    loop Detailed Analysis Loop
-        ChatGPT->>RAG: Executes Targeted Deep Searches Based on Strategy
-        RAG-->>Python: Provides In-depth Search Results
-        Python->>Python: Synthesizes and Interprets Findings
-    end
-    Python->>Python: Compiles Comprehensive Analysis Report
-    Python-->>ChatGPT: Finalizes and Formats Report
-    ChatGPT->>User: Presents Detailed Contract Analysis
-```
-
 ### Example Usage
 
 <p align="center">
