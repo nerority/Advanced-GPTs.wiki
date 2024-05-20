@@ -60,5 +60,5 @@ sequenceDiagram
 ### Example Usage
 
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/4751a727-842f-4151-8564-3d23ebe4e49c" width="60%">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/5c5d9baf-e6d4-4a06-9ee8-029a577aebe9" width="60%">
 </p>
