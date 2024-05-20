@@ -20,25 +20,25 @@ Utilize this GPT to explore the realms of endless visual possibilities. Start by
 - **Starting Point**: This allows you to control the exact starting point of the progression. (E.g. If your base description is a man, your dimension is strength increasing, for the starting point you could set something like weak, or even strong to begin from that point)
 - **Rate**: This allows you to control the speed of the progression. (E.g. Slow, medium, fast, etc. Can be creative.)
 
-**Initial Commands**
+## User Commands
 
 > **THESE COMMANDS START NEW INFINITE PROGRESSIONS, PICK ONE AND START**
 
-- `!start [description of base image, aspect to progress]` - Easy start for new progression
-- `!advStart [base image description, dimension, direction, starting point, rate]` - Initiates the refined progression.
-- `!demo` - Demonstrates the tool using an example progression.
-- `!commands` - Displays a detailed command menu for user guidance.
+**Input**
 
-**Follow-up Commands**
+- `!start [description of base image, dimension to progress]` - Start the progression by adding your details with this command
+- `!advStart [description of base image, dimension to progress, direction, starting point, rate]` - Enter this command with any degree of detail filled out to begin a more controlled progression
+- `!demo` - Executes the workflow for AI synthesized data to demonstrate and test the workflow (random progression)
+- `!help` - Explain commands, directing users to https://discord.gg/jBKjsqA6pb for usage instructions, help, feedback, and other custom GPTs by Nerority
 
-> **THESE COMMANDS ARE USED TO FINE-TUNE THE ACTIVE PROGRESSION. USE/STACK AS DESIRED OR SIMPLY HIT N AND SIT BACK.**
+**Control**
 
-- `!addDimension [dimension, direction, starting point, progression rate]`: Adds a new dimension to the progression.
-- `!removeDimension [dimension]`: Removes an existing dimension.
-- `!invertDirection [dimension]`: Inverts the progression direction in a specified dimension.
-- `!adjustRate [dimension, new rate]`: Modifies the progression rate.
-- `!updateBase [new base context]`: Updates the base image for subsequent progressions.
-- `N`: Proceeds to the next set of five progressions.
+- `!addDimension [dimension, direction, starting point, progression rate]`
+- `!removeDimension [dimension]`
+- `!invertDirection [dimension]`
+- `!adjustRate [dimension, new progression rate]`
+- `!updateBase [context]`
+- `N` - Proceed with the next set of 5 progressions.
 
 ### Workflow
 
@@ -46,24 +46,29 @@ Utilize this GPT to explore the realms of endless visual possibilities. Start by
 sequenceDiagram
     participant User
     participant ChatGPT
-    participant DallE as DALL-E
+    participant Python
+    participant DALL-E
 
-    User->>ChatGPT: Inputs Commands
-    ChatGPT->>DallE: Initial Image Generation
-    DallE-->>ChatGPT: Initial Image
+    User->>ChatGPT: Inputs Commands (e.g., !start)
+    ChatGPT->>DALL-E: Initial Image Generation
+    DALL-E-->>ChatGPT: Initial Image
+    ChatGPT->>Python: Create dataframe for image progression
+    Python->>ChatGPT: Return empty dataframe
     loop Progressive Visualization Loops
-        ChatGPT->>DallE: Progress Image in Specified Dimensions
-        DallE-->>ChatGPT: Progressed Image
+        ChatGPT->>DALL-E: Progress image in specified dimensions
+        DALL-E-->>ChatGPT: Progressed image
+        ChatGPT->>Python: Update dataframe with progressed image
+        Python->>ChatGPT: Return updated dataframe
     end
-    ChatGPT-->>ChatGPT: Compile Progression Status
-    ChatGPT->>User: Displays Current Progression Status Menu
-    ChatGPT->>User: Presents User Command Menu
-    User->>ChatGPT: Inputs Next Commands
-    Note over ChatGPT: Resource Management and Continuation Setup
+    ChatGPT-->>ChatGPT: Compile progression status
+    ChatGPT->>User: Displays current progression status menu
+    ChatGPT->>User: Presents user command menu
+    User->>ChatGPT: Inputs next commands
+    Note over ChatGPT: Resource management and continuation setup
 ```
 
+### Example Usage
+
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/c4502ac9-e05f-48af-b724-050d7fbdac8c" alt="First" width="30%" height="3000">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/0a8c0673-8018-497c-8c58-e35402c39c95" alt="Second" width="30%" height="3000">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/fcca86b4-183f-408d-85cf-830290422196" alt="Second" width="30%" height="3000">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/b04fe5d8-f0b1-4d9c-8214-205b7ed776df" alt="First" width="60%">
 </p>
