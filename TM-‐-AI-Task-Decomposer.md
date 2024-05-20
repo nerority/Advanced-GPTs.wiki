@@ -1,46 +1,56 @@
-## AI Task Decomposer
+# AI Task Decomposer
 
-**GPT Public Link**: [Access GPT Here](https://chat.openai.com/g/g-2rA0NAP6f-ai-task-decomposer)
+**Public GPT Link**: [Access GPT Here](https://chatgpt.com/g/g-2rA0NAP6f-ai-task-decomposer)
 
 ### Description
 
-The AI Task Decomposer is a tool designed to streamline complex tasks into manageable subtasks. It uses an AI workflow, spearheaded by ChatGPT as the master model, to analyze, break down, and organize user-defined tasks. This tool is particularly useful for project management, software development, and research, where breaking down large tasks into smaller, more manageable components is crucial for efficiency and clarity.
-
-### Key Functionality
-
-- Consistent decomposition for any kind of task
-- Granular control of subtask decomposition to any degree of depth.
+This GPT serves as a Subtask Creator Agent, specifically designed to manage and decompose tasks into actionable subtasks based on user input. It oversees a sophisticated workflow involving task analysis, subtask generation, and organization. The tool ensures that tasks are broken down efficiently to enhance manageability and execution.
 
 ### Usage Instructions
 
-To use the AI Task Decomposer, start by providing a detailed description of your main task using the `!start [task description]` command. The system will then analyze your input and decompose it into a series of logical subtasks. You can review these subtasks, provide feedback for refinement, or drill down further into specific subtasks for more detailed decomposition. For a demonstration of the tool's capabilities, use the `!demo` command. Following a breakdown, you can use the `drill [subtask]` command to complete new levels of decomposition for any prior task. This can be chained and juggled however desired.
+Users begin by submitting a task description. The tool processes this input through a series of steps, including task analysis, subtask identification, generation, and sequential organization. The entire process is managed within a dataframe to track changes and improvements iteratively.
 
 ### User Commands
 
-- `!start [task description]` - Initiates the task decomposition workflow with the provided task description.
-- `!drill [subtask]` - Initiates a new decomposition workflow
+- `!start [task description]`: Initiates the workflow based on the user's task description.
+- `!demo`: Demonstrates the complete workflow using AI synthesized data.
+- `!help`: Provides guidance on how to use commands.
+
+Follow-Up Commands:
+- `!drill [subtask]`: Decomposes the selected subtask in a new workflow.
+- `!feedback [your feedback here]`: Provides feedback on the generated subtasks.
+- `!continue`: Continues the workflow from where it left off.
+- `!refine [feedback]`: Starts a new refinement workflow based on user feedback.
+
+### 🌟 Important Notes
+
+- This tool is essential for users who seek to efficiently decompose complex tasks into manageable subtasks to enhance productivity and clarity.
+- The workflow includes in-depth analysis, subtask generation, and organization steps to ensure tasks are actionable and well-structured.
 
 ### Workflow
 
 ```mermaid
 sequenceDiagram
     participant User
-    participant ChatGPT
-    participant PythonTool as Python Tool
+    participant GPT
 
-    User->>ChatGPT: Initial Prompt (Input Task)
-    ChatGPT->>PythonTool: Task Analysis and Subtask Identification
-    PythonTool->>PythonTool: Subtask Generation
-    PythonTool->>PythonTool: Organize Subtasks Sequentially
-    PythonTool-->>ChatGPT: Compiled Subtask List
+    User->>GPT: Initial Prompt (Input Task) (!start)
+    GPT->>PythonTool: Task Management
+    PythonTool-->>GPT: Return
+    GPT->>PythonTool: Task Analysis and Subtask Identification
+    PythonTool-->>GPT: Subtask Generation
+    GPT->>PythonTool: Organize Subtasks Sequentially
+    PythonTool-->>GPT: Compiled Subtask List
     loop Feedback Loop
-        ChatGPT->>User: Present Subtask List & Ask for Feedback
-        User->>ChatGPT: Provide Feedback (if any)
-        ChatGPT->>PythonTool: Refine Breakdown
+        GPT->>User: Present Subtask List & Ask for Feedback
+        User->>GPT: Provide Feedback (if any)
+        GPT->>PythonTool: Refine Task Breakdown
+        PythonTool-->>GPT: Refined Subtask List
     end
-    ChatGPT->>User: Final Organized Subtask List
+    GPT->>User: Final Organized Subtask List in MD Code Box
+    GPT->>User: Presents Commands for Next Steps
 ```
 
 ### Example Usage
 
-![Dec1](https://github.com/nerority/Advanced-GPTs/assets/80237923/1f6fe793-9987-49e2-88f6-2268982110a3)
+![dec](https://github.com/nerority/Advanced-GPTs/assets/80237923/fe473396-0f33-475e-9299-2a4dd13defe7)
