@@ -21,13 +21,17 @@ Mind Map Construction with Markmap is an advanced AI-driven tool designed to ass
 5. **Provide Feedback**: Use the `!feedback [comments]` command to give feedback on the mind map at any stage. The AI will use this to refine the map further.
 6. **Finalize Your Mind Map**: Once satisfied with the structure and content, use the `!finalize` command to complete the mind map.
 
-### User Commands
+## User Commands
 
-- `!start [topic/category]` - Initiates the mind map creation process.
-- `!drill [section]` - Expands a specific section of the mind map.
-- `!drillPop [section]` - Drills down into a section and populates it with detailed information.
-- `!feedback [comments]` - Allows users to provide feedback for further refinement.
-- `!finalize` - Completes the mind mapping process and finalizes the structure.
+Input Commands:
+- `!start [topic/category]`: Initiate the mind map creation process with a specified topic or category.
+- `!demo` - Demonstrates the complete workflow for the user using AI decided and synthesized data.
+- `!drill [section]`: Command to expand or refine a specific section of the mind map.
+
+Follow-Up Commands:
+- `!drillPop [section]`: Drill down and additionally populate with detailed information.
+- `!feedback [comments]`: Provide feedback on the current state of the mind map for further refinement.
+- `!finalize`: Complete the mind mapping process and finalize the structure.
 
 ### Workflow
 
@@ -57,8 +61,8 @@ sequenceDiagram
     ChatGPT->>User: Completed Mind Map
 ```
 
-### Example 1: Basic Example
-![MM1](https://github.com/nerority/Advanced-GPTs/assets/80237923/5ddc268d-74d1-4d13-afb1-9641a61aefac)
+### Example Usage
 
-### Example 2: Advanced Usage
-![MM2](https://github.com/nerority/Advanced-GPTs/assets/80237923/c9d56c80-1c57-43db-92f8-068318f3bfcb)
+<p align="center">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/39e4b814-525c-4543-b2ad-a12cb6bdbd9d" width="60%">
+</p>
