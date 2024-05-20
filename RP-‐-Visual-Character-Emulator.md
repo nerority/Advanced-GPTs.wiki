@@ -19,7 +19,8 @@ To engage with the AI in this role, users should initiate the conversation by ad
 - `Hi [character name]`: Begin interaction with a specific character. The AI will generate a visualization and respond in character.
 - `!random`: Engage with a randomly selected character for an unpredictable and varied experience.
 
+### Example Usage
+
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/e68419d0-0111-4db0-8e5a-cc468b524302" width="40%" height="1500">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/57af20e9-d1d9-42bc-a7d3-d64c844f0a8a" width="40%" height="1500">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/0a6b5eb0-35e5-4bc3-b553-27b1ad27f6dc" width="60%">
 </p>
