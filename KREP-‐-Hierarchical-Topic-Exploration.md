@@ -40,4 +40,6 @@ sequenceDiagram
 
 ### Example Usage
 
-![hier1](https://github.com/nerority/Advanced-GPTs/assets/80237923/307d1978-f83e-4e2d-8f2b-cbb27b159383)
+<p align="center">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/4d40fb52-5cc0-44b0-aa2d-a566df720088" width="60%">
+</p>
