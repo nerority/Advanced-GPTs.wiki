@@ -29,19 +29,20 @@ Chaining Commands:
 ```mermaid
 sequenceDiagram
     participant User
-    participant GPT
+    participant ChatGPT
+    participant Python
 
-    User->>GPT: Submits Task Requirement (!selectAgent)
-    GPT->>PythonTool: Task Management
-    PythonTool-->>GPT: Return
-    GPT->>User: !help Menu Display
-    GPT->>PythonTool: Analyze User Input
-    PythonTool-->>GPT: Identified Task Nature
-    GPT->>PythonTool: Consult AI Agents
-    PythonTool-->>GPT: Suggested AI Agents
-    GPT->>PythonTool: Determine Optimal Chain
-    PythonTool-->>GPT: Optimized Agent Chain
-    GPT->>User: Present Final Sequence, Commands
+    User->>ChatGPT: Submit Task Requirement
+    ChatGPT->>Python: Task Management
+    Python-->>ChatGPT: Return
+    ChatGPT->>User: Menu Display
+    ChatGPT->>Python: Analyze
+    Python-->>ChatGPT: Identified Task Nature
+    ChatGPT->>Python: Consult AI Agents
+    Python-->>ChatGPT: Suggested AI Agents
+    ChatGPT->>Python: Determine Optimal Chain
+    Python-->>ChatGPT: Optimized Chain
+    ChatGPT->>User: Present Final Sequence, Commands
 ```
 
 ### Usage Example
