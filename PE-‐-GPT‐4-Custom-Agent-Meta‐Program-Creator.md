@@ -15,6 +15,8 @@ Users begin by providing a topic, theme, or skill for the program creation. The 
 - `!start [description]`: Initiates the workflow based on the user's input.
 - `!demo`: Demonstrates the complete workflow using AI synthesized data.
 - `!help`: Provides guidance on how to use commands.
+
+Follow-Up Commands:
 - `!experiment`: Initiates an experimentation loop to refine program variations.
 - `!refine [feedback]`: Starts a new refinement workflow based on user feedback.
 
@@ -31,22 +33,22 @@ sequenceDiagram
     participant GPT
 
     User->>GPT: Input Topic/Theme/Skill (!start)
-    GPT->>PythonTool: Create DataFrame for Program Management
-    PythonTool-->>GPT: Return empty dataframe
+    GPT->>PythonTool: Program Management
+    PythonTool-->>GPT: Return dataframe
     GPT->>PythonTool: Analyze User Input for Conceptualization
-    PythonTool-->>GPT: Conceptualized Program Structure, update dataframe
+    PythonTool-->>GPT: Conceptualized Program Structure
     GPT->>PythonTool: Design Program Mechanics
-    PythonTool-->>GPT: Program Mechanics, update dataframe
+    PythonTool-->>GPT: Program Mechanics
     GPT->>PythonTool: Design Program Workflow
-    PythonTool-->>GPT: Program Workflow, update dataframe
+    PythonTool-->>GPT: Program Workflow
     GPT->>ChatGPT: Synthesize Final AI Program
-    ChatGPT->>ChatGPT: Format Program in Markdown and Mermaid Code Box
+    ChatGPT->>ChatGPT: Format Program
     GPT->>User: Final Program Presentation
     loop User Interaction
         User->>GPT: Issues Command
         alt Prompt Variation Experimentation
             loop Experimentation Loop
-                GPT->>PythonTool: Experiment with Program Variants
+                GPT->>PythonTool: Experiment with Variants
                 PythonTool-->>GPT: Feedback and Learning
             end
             GPT->>User: Present results
