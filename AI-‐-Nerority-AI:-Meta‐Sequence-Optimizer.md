@@ -46,4 +46,6 @@ sequenceDiagram
 
 ### Usage Example
 
-![mso](https://github.com/nerority/Advanced-GPTs/assets/80237923/69d3930a-0365-4845-95f0-fa3a00d349ad)
+<p align="center">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/69d3930a-0365-4845-95f0-fa3a00d349ad" width="60%">
+</p>
