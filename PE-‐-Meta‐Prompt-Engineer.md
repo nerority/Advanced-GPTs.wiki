@@ -34,20 +34,20 @@ sequenceDiagram
     participant GPT
 
     User->>GPT: Provides Initial Prompt (!start)
-    GPT->>PythonTool: Create DataFrame for Prompt Management
-    PythonTool-->>GPT: Return empty dataframe
-    GPT->>PythonTool: Comprehensive Understanding Analysis
-    PythonTool-->>GPT: Deep-Dive Analysis Results, update dataframe
-    GPT->>PythonTool: Adaptive Contextualization
-    PythonTool-->>GPT: Contextualized Prompt Data, update dataframe
+    GPT->>PythonTool: Create DataFrame
+    PythonTool-->>GPT: Return dataframe
+    GPT->>PythonTool: Comprehensive Analysis
+    PythonTool-->>GPT: Analysis Results
+    GPT->>PythonTool: Contextualization
+    PythonTool-->>GPT: Contextualized Prompt
     GPT->>PythonTool: CoT Expansion
-    PythonTool-->>GPT: CoT Steps, update dataframe
+    PythonTool-->>GPT: CoT Steps
     GPT->>PythonTool: Universal Personalization
-    PythonTool-->>GPT: Personalization Fields, update dataframe
+    PythonTool-->>GPT: Personalization Fields
     GPT->>PythonTool: Optimization of Efficiency & Precision
-    PythonTool-->>GPT: Optimized Prompt, update dataframe
+    PythonTool-->>GPT: Optimized Prompt
     GPT->>PythonTool: Synthesize Final Refined Prompt
-    PythonTool-->>GPT: Final Refined Prompt, update dataframe
+    PythonTool-->>GPT: Final Refined Prompt
     GPT->>User: Present Final Refined Prompt and Commands
     loop User Interaction
         User->>GPT: Issues Command
