@@ -1,6 +1,6 @@
 # **Mind Map Construction with Markmap**
 
-**GPT Public Link**: [Access GPT Here](https://chat.openai.com/g/g-KzUByD91T-mind-map-construction-with-markmap)
+**GPT Public Link**: [Access GPT Here](https://chatgpt.com/g/g-KzUByD91T-mind-map-constructor)
 
 **Visualization Tool**: https://markmap.js.org/repl
 
