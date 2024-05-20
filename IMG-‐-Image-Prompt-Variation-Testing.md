@@ -38,7 +38,8 @@ sequenceDiagram
     end
 ```
 
+### Example Usage
+
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/10fc87a1-35b4-44c2-b710-9e7b2a8068d4" width="48%" height="1500">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/609795f2-12fb-4f49-83ef-5afce79b0fe1" width="48%" height="1500">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/6f79fdf1-bc3c-4be3-9e3a-97f1d50f8792" width="60%">
 </p>
