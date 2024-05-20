@@ -1,21 +1,59 @@
-## Business Contract Analyzer
+# Business Contract Analysis
 
-**GPT Public Link**: [Access GPT Here](https://chat.openai.com/g/g-UGAw5ZABB-business-contract-analysis)
+**Public GPT Link**: [Access GPT Here](https://chatgpt.com/g/g-UGAw5ZABB-business-contract-analysis)
 
 ### Description
 
-The Business Contract Analyzer is a sophisticated tool designed to provide a comprehensive analysis of legal contracts. Strategically leveraging RAG Search for in-depth content extraction and the Python tool for planning and data synthesis, it offers a granular review of contractual documents. This tool is especially beneficial for legal professionals and businesses who require a thorough understanding and interpretation of contract terms, conditions, and implications.
+This GPT serves as a Business Contract Analyzer, designed to manage and analyze legal contracts thoroughly. It leverages the capabilities of RAG Search for detailed content extraction and the Python tool for strategic planning and data synthesis. The tool ensures that legal professionals receive comprehensive and accurate contract analysis reports.
 
 ### Usage Instructions
 
-To utilize the Business Contract Analyzer, users should upload the legal document they wish to analyze. The tool then proceeds on a multi-faceted analysis process, dissecting the contract's content to provide insights on key clauses, potential legal implications, and areas of concern or interest. The advanced start can be used to refine the analysis based on user preferences.
+Users start by uploading a legal contract. The tool processes this document through a series of steps, including initial content extraction, strategic deeper searches, and synthesis of findings into a comprehensive report. The entire process is managed within a dataframe to track changes and improvements iteratively.
 
 ### User Commands
 
-- `!start` - Initiates the analysis process based on the user-uploaded contract.
-- `!advStart [specific interests]` - Launches an in-depth analysis focusing on areas specified by the user, such as particular clauses, legal risks, or obligations.
-- `!demo` - Demonstrates the tool's capabilities using synthesized data for a better understanding of its functionality.
+- `!start`: Executes the workflow based on the user-uploaded document.
+- `!advStart [specific interests]`: Initiates an in-depth analysis for user-defined interests.
+- `!demo`: Demonstrates the complete workflow using synthesized data.
+- `!help`: Provides guidance on how to use commands.
 
+### 🌟 Important Notes
+
+- This tool is essential for users who need thorough and detailed analysis of legal contracts, ensuring high-quality and well-structured reports.
+- The workflow includes steps for initial document understanding, strategic deeper searches, and synthesis of findings to ensure comprehensive analysis.
+
+### Workflow
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant GPT
+    participant RAG as RAG Search
+    participant Python
+
+    User->>GPT: Uploads Document (!start)
+    GPT->>Python: Document Management
+    Python-->>GPT: Return
+    GPT->>RAG: Initial Document Search
+    RAG-->>GPT: Initial High-level Document Understanding
+    GPT->>Python: Create Strategy for Deeper Searches
+    Python-->>GPT: Deeper Search Strategy
+    loop Deep Analysis Loop
+        GPT->>RAG: Execute Deeper Search (Analyze Contract, Key Clauses, Risk Assessment)
+        RAG-->>Python: Search Results
+        Python->>Python: Synthesize Results
+    end
+    Python-->>GPT: Compile Results and Generate Analysis Report
+    GPT->>User: Present Report Save and Commands
+```
+
+### User Command Hotkeys
+
+**Commands**:
+- `!start`: Executes workflow based on user-uploaded document.
+- `!advStart [specific interests]`: Initiates an in-depth analysis for user-defined interests.
+- `!demo`: Demonstrates the complete workflow with synthesized data.
+- `!help`: Explains commands and directs users to [Nerority's GitHub](https://github.com/nerority/Advanced-GPTs) for usage instructions, help, feedback, and other custom GPTs by Nerority.
 
 ### Workflow
 
@@ -24,23 +62,25 @@ sequenceDiagram
     participant User
     participant ChatGPT
     participant RAG as RAG Search
-    participant PythonTool as Python Tool
+    participant Python as Python Tool
 
     User->>ChatGPT: Uploads Contract Document
     ChatGPT->>RAG: Conducts Initial Full Document Analysis
-    RAG-->>PythonTool: Extracts Key Contractual Elements
-    PythonTool->>PythonTool: Develops a Strategy for Deep Analysis
-    PythonTool-->>ChatGPT: Outlines Detailed Search Strategy
+    RAG-->>Python: Extracts Key Contractual Elements
+    Python->>Python: Develops a Strategy for Deep Analysis
+    Python-->>ChatGPT: Outlines Detailed Search Strategy
     loop Detailed Analysis Loop
         ChatGPT->>RAG: Executes Targeted Deep Searches Based on Strategy
-        RAG-->>PythonTool: Provides In-depth Search Results
-        PythonTool->>PythonTool: Synthesizes and Interprets Findings
+        RAG-->>Python: Provides In-depth Search Results
+        Python->>Python: Synthesizes and Interprets Findings
     end
-    PythonTool->>PythonTool: Compiles Comprehensive Analysis Report
-    PythonTool-->>ChatGPT: Finalizes and Formats Report
+    Python->>Python: Compiles Comprehensive Analysis Report
+    Python-->>ChatGPT: Finalizes and Formats Report
     ChatGPT->>User: Presents Detailed Contract Analysis
 ```
 
+### Example Usage
+
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/611bbc2b-b5cc-4cf5-be02-10f89563b052" width="40%" height="100%">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/44b0537b-9cb0-4f3d-ae66-36abd9a7aa59" width="60%">
 </p>
