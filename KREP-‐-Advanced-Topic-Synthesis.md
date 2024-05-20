@@ -18,10 +18,6 @@ To use this tool, start by initiating the workflow with a topic of interest with
 - `!demo` - Run a demonstration using a predefined topic to showcase the tool's capabilities.
 - `!help` - Access instructions, command explanations, and additional resources.
 
-**For Final Synthesis**
-
-- `G` - Command to generate the comprehensive final report of the topic exploration.
-
 **Post Synthesis**
 
 - `!refine [feedback]` - Refine the report based on specific feedback or insights.
@@ -34,38 +30,29 @@ To use this tool, start by initiating the workflow with a topic of interest with
 sequenceDiagram
     participant User
     participant ChatGPT
-    participant PythonTool as Python Tool
-    participant Browser as Browser Tool
+    participant Python
+    participant Browser
 
-    Note over User,ChatGPT: Workflow Initiation
-    User->>ChatGPT: Provide Topic & Focus Areas
-    ChatGPT->>PythonTool: Initial Topic Mapping
-    PythonTool-->>ChatGPT: Results
-    ChatGPT->>PythonTool: Subtopic Segmentation & Historical Context
-    PythonTool-->>ChatGPT: Results
-
-    Note over ChatGPT,Browser: Browsing
-    ChatGPT->>Browser: Comparative Analysis & Deep Dive
-    Browser->>Browser: Research Practical Applications
-    Browser-->>ChatGPT: Research Results
-
-    Note over ChatGPT, PythonTool: Synthesize Research Results
-    ChatGPT->>PythonTool: Synthesize the Findings from the Browser Tool Searches
-    PythonTool-->>ChatGPT: Synthesized Research
-
-    ChatGPT->>PythonTool: Compile Results
-    ChatGPT->>User: Commands
-    Note over User, ChatGPT: Pause
-
-    Note over User,ChatGPT: Final Synthesis
-    ChatGPT->>User: Final Report
-    ChatGPT->>User: Commands
-    loop Feedback Loop for Refinement
-        ChatGPT->>ChatGPT: Refine Content Based on User Feedback
-        ChatGPT-->>User: Updated Exploration Content
-    end
+    User->>ChatGPT: Initiate workflow with topic and focus areas
+    ChatGPT->>Python: Create initial dataframe
+    Python->>ChatGPT: Return empty dataframe
+    ChatGPT->>Python: Perform semantic and conceptual mapping
+    Python->>ChatGPT: Return updated dataframe with synonyms and related concepts
+    ChatGPT->>Python: Segment subtopics and add historical context
+    Python->>ChatGPT: Return dataframe with subtopics and historical context
+    ChatGPT->>Browser: Perform comparative analysis and detailed study
+    Browser->>ChatGPT: Return detailed comparative data
+    ChatGPT->>Python: Populate dataframe with comparative analysis results
+    Python->>ChatGPT: Return comprehensive dataframe
+    ChatGPT->>User: Present commands for next steps and pause
+    User->>ChatGPT: Provide input for final synthesis
+    ChatGPT->>Python: Synthesize full topic overview report
+    Python->>ChatGPT: Return well-formatted markdown report
+    ChatGPT->>User: Present final report
 ```
 
+### Example Usage
+
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/b880b408-10e8-424c-b8ed-3c721da2f1b9" width="60%" height="2000">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/ae486152-8ee0-4430-a7fe-33bb419770b4" width="60%">
 </p>
