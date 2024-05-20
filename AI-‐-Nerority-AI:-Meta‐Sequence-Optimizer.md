@@ -1,4 +1,4 @@
-# Nerority GPT Agent Selector and Task Optimizer
+# Nerority AI: Meta‐Sequence Optimizer
 
 **Public GPT Link**: [Access GPT Here](https://chatgpt.com/g/g-3ZCuWc0Di-nerority-ai-meta-sequence-optimizer)
 
