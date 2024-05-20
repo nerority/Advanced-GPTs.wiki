@@ -15,7 +15,7 @@ The process begins with the user providing an initial prompt. This prompt underg
 Input:
 - `!start [meta-prompt to refine]`: Initiates the workflow with the user's initial prompt.
 - `!demo`: Demonstrates the complete workflow using AI synthesized data.
-- `!help`: Provides guidance on how to use commands and directs users to [Nerority's GitHub](https://github.com/nerority/Advanced-GPTs) for more detailed information.
+- `!help`: Provides guidance on how to use commands.
 
 Follow-Ups:
 - `!experiment`: Initiates an experimentation loop to refine prompt variations.
