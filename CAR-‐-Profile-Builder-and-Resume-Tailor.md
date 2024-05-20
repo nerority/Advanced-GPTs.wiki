@@ -1,60 +1,65 @@
-## Automated Career Profile Builder, Resume Optimizer, and Target Position Tailoring
+# Automated Career Analysis and Resume Tailoring
 
-**GPT Public Link**: [Access GPT Here](https://chat.openai.com/g/g-GXHtNv7ez-automated-career-profile-analyst-and-resume-tailor)
+**Public GPT Link**: [Access GPT Here](https://chatgpt.com/g/g-GXHtNv7ez-automated-career-profile-analyst-and-resume-tailor)
 
 ### Description
 
-In today's highly competitive job market, standing out is more crucial than ever. This GPT, a masterpiece of my creation, tackles this challenge head-on. It's an advanced AI-driven tool that automates the intricate process of building a detailed career profile, optimizing resumes, and tailoring them for specific job roles. Leveraging the latest in AI, it analyzes market trends and job requirements, ensuring that your resume not only shines but also aligns perfectly with current market demands.
-
-I know full well how frustrating applying for jobs can be for the average person in the current day. With the level of expected tailoring and ATS systems to deal with, it can be a full-time job and more on its own. This was intended from the start to shake things up once and for all.
-
-Make me proud 😎
+This GPT functions as a Career Analysis and Resume Tailoring Agent, specifically designed to manage and optimize the process of analyzing career data and creating tailored resumes based on user input. It oversees a sophisticated workflow involving data collection, profile analysis, skill mapping, and resume writing. The tool ensures that resumes are customized effectively to highlight the user’s strengths and career trajectory.
 
 ### Usage Instructions
 
-This tool is a godsend for job seekers and professionals looking to give their careers a boost. Simply provide your career-related documents, and watch as the AI transforms them into a polished, market-aligned profile and a tailored resume. It's particularly adept at distilling complex career histories into compelling narratives that resonate with recruiters.
-
-After the first phase is complete, you should enter `C` and allow the workflow to finish the 2nd phase. After the final resume is saved, you can use the next steps for automated quality tailoring for any position. Simply feed the description in and the comprehensive context is pre-framed for high-quality tailoring.
+Users begin by uploading their career-related documents. The tool processes this input through a series of steps, involving comprehensive profile analysis, detailed experience and skills mapping, and tailored resume writing. The entire process is managed within a dataframe to track changes and improvements iteratively.
 
 ### User Commands
 
-- `!start` - Initiates the advanced workflow using your uploaded career documents.
-- `!demo` - Demonstrates the tool's capabilities using synthesized data.
-- `G` - Generates the refined resume with elegant markdown formatting.
-- `!tailor [job description]` - Performs tailored resume optimization based on a job description you provide. Feed the tool a job description, and it will craft a resume that speaks directly to that role's needs.
+**Starting Actions**:
+- `!start`: Initiates the workflow based on the uploaded document.
+- `!demo`: Demonstrates the complete workflow using AI synthesized data.
+- `!help`: Provides guidance on how to use commands.
 
+**Post Actions**:
+- `!tailor [job desc.]`: Creates a new tailored resume based on the provided job description.
+
+### 🌟 Important Notes
+
+- This tool is essential for professionals and job seekers who want to optimize their resumes to better align with their career goals and job market demands.
+- The workflow includes comprehensive steps for data handling, profile analysis, skill mapping, and resume writing to ensure the final resume is highly effective and professional.
 
 ### Workflow
 
 ```mermaid
 sequenceDiagram
-		participant User
-		participant ChatGPT
-		participant RAG as RAG Search
-		participant Python as Python Tool
-		participant Browser as Browser Tool
-		
-		User->>ChatGPT: Uploads Career Documents
-		ChatGPT->>Python: Plan Workflow
-		Python-->>ChatGPT: Workflow Action Sequence
-		ChatGPT->>RAG: Initial Comprehensive Profile Analysis
-		RAG-->>Python: Career Information
-		Python->>PythonTool: High-Level Profile Knowledge Token Creation
-		PythonTool->>RAG: Detailed Experience Analysis
-		RAG-->>Python: Detailed Experience Mapping
-		PythonTool->>RAG: Comprehensive Skills Analysis
-		RAG-->>Python: Skill Mapping
-			%% Create Profile Dataframe
-		PythonTool->>PythonTool: Final Profile Dataframe
-		ChatGPT->>Browser: Job Market Research
-		Browser-->>Python: Research Results
-		Python->>Python: Synthesize Findings and Strategize
-		Python-->>ChatGPT: Findings and Strategy
-		ChatGPT->>Python: Manually Write the Full Tailored Resume
-		Python-->>ChatGPT: New Text for Tailored Resume
-		Python->>Python: Format Tailored Resume
-		Python-->>ChatGPT: Present Final Resume and Commands
-		ChatGPT->>User: Present Resume, Hotkeys
+    participant User
+    participant ChatGPT
+    participant RAG as RAG Search
+    participant Python as Python Tool
+
+    User->>ChatGPT: Uploads Career Documents (!start)
+    ChatGPT->>Python: Create DataFrame for Career Analysis
+    Python-->>ChatGPT: Return empty dataframe
+    ChatGPT->>Python: Plan Workflow Sequence
+    Python-->>ChatGPT: Workflow Action Sequence
+    ChatGPT->>RAG: Initial Comprehensive Profile Analysis
+    RAG-->>Python: Career Information
+    ChatGPT->>Python: Populate Initial Data
+    Python-->>ChatGPT: Initial Data
+    ChatGPT->>RAG: Detailed Experience Analysis
+    RAG-->>Python: Detailed Experience Mapping
+    ChatGPT->>Python: Populate Experience Key
+    Python-->>ChatGPT: Updated Experience Key
+    ChatGPT->>RAG: Comprehensive Skills Mapping
+    RAG-->>Python: Skills Data
+    ChatGPT->>Python: Complete Skills Mapping
+    Python-->>ChatGPT: Updated Skills Key
+    ChatGPT->>Python: Create Final Profile Dataframe
+    Python-->>ChatGPT: Final Profile Dataframe
+    ChatGPT->>Python: Career Trajectory Mapping and Develop Strategy
+    Python-->>ChatGPT: Career Trajectory Map, Strategy
+    ChatGPT->>Python: Tailored Resume Writing
+    Python-->>ChatGPT: New Text for Tailored Resume
+    ChatGPT->>Python: Format Tailored Resume
+    Python-->>ChatGPT: Present Final Resume
+    ChatGPT->>User: Present Resume, Hotkeys
 ```
 
 ### Example Usage
