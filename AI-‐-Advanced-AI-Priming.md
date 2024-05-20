@@ -12,9 +12,9 @@ Users begin by providing the initial priming context and objectives. The tool pr
 
 ### User Commands
 
-- `!prime [Task Space]`: Executes the complete advanced priming workflow based on user input, achieving hyper-prime for GPT-4 to its maximum potential.
-- `!demo`: Demonstrates the complete automated workflow using AI synthesized data for a hyper-complex prime for a valuable meta-purpose.
-- `!help`: Provides guidance on how to use commands and directs users to [Nerority's Discord](https://discord.gg/jBKjsqA6pb) for more detailed information.
+- `!prime [Task Space]`: Executes the workflow to prime the LLM for the given task space.
+- `!demo`: Demonstrates the workflow.
+- `!help`: Provides guidance on how to use commands.
 
 ### 🌟 Important Notes
 
@@ -30,28 +30,19 @@ sequenceDiagram
     participant Python as Python Tool (For Data Analysis & Synthesis)
 
     User->>ChatGPT: Provide Priming Context and Objectives (!start)
-    ChatGPT->>Python: Create DataFrame for Priming Management
-    Python-->>ChatGPT: Return empty dataframe
-    loop Collect Priming Context
-        ChatGPT->>User: Prompt for Additional Context (If Necessary)
-        User-->>ChatGPT: Provide Additional Context
-        ChatGPT->>Python: Update DataFrame with Context
-        Python-->>ChatGPT: DataFrame updated
-    end
+    ChatGPT->>Python: Priming Management
+    Python-->>ChatGPT: Return
     ChatGPT->>ChatGPT: Apply Contextual Priming Based on Provided Information
-    ChatGPT->>Python: Update DataFrame with Contextual Priming
-    Python-->>ChatGPT: DataFrame updated
+    ChatGPT->>Python: Contextual Priming
     loop Experiment with Prompt Engineering
         ChatGPT->>ChatGPT: Create Tailored Prompts
         ChatGPT->>Python: Send Prompt for Execution
-        Python-->>ChatGPT: Return Execution Results, update dataframe
-        ChatGPT->>User: Present Intermediate Results
-        User-->>ChatGPT: Provide Feedback
-        ChatGPT->>Python: Refine Prompts Based on Feedback, update dataframe
+        Python-->>ChatGPT: Return Execution Results
+        ChatGPT->>Python: Reflect on Intermediate Results
+        Python-->>ChatGPT: Provide Feedback
+        ChatGPT->>Python: Refine Prompts Based on Feedback
     end
-    ChatGPT->>User: Deliver Final Tailored and Optimized Response
-    ChatGPT->>Python: Update DataFrame with Final Response
-    Python-->>ChatGPT: DataFrame updated
+    ChatGPT->>User: Deliver Final Response
 ```
 
 ### Example Usage
