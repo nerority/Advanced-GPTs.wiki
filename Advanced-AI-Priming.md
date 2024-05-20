@@ -4,27 +4,22 @@
 
 ### Description
 
-This GPT serves as an Advanced AI Priming Expert, designed to gather and synthesize user-specific context and objectives to prime GPT-4 for tailored responses. It oversees a sophisticated workflow involving context gathering, prompt engineering, iterative refinement, and final response delivery. The tool ensures that responses are highly optimized and aligned with user intent.
+This GPT serves as an Advanced AI Priming Expert, designed to manage and execute sophisticated priming and prompt refinement processes. It oversees a structured workflow involving priming input gathering, context application, prompt engineering, iterative refinement, and hyper-priming logic synthesis. The tool ensures that AI responses are tailored and optimized to meet user-specified objectives effectively.
 
 ### Usage Instructions
 
-Users begin by providing the initial priming context and objectives. The tool processes this input through a series of steps, including creating a dataframe for priming management, applying contextual priming, and iteratively refining prompts based on user feedback. The entire process is managed within a dataframe to track changes and improvements iteratively.
+Users begin by providing the initial priming context and objectives. The tool processes this input through a series of steps, including creating a dataframe for priming management, applying contextual priming, iterative prompt engineering and refinement, and synthesizing hyper-priming logic. The entire process is managed within a dataframe to track changes and improvements iteratively.
 
 ### User Commands
 
-- `!start [Input]`: Initiates the workflow based on the user's input.
-- `!advStart [Input]`: Immediately executes the complete advanced priming workflow based on the user's input without additional inputs.
-- `!demo`: Demonstrates the complete workflow using AI synthesized data.
-- `!help`: Provides guidance on how to use commands.
-
-Follow-Up:
-- `!continue`: Continues the workflow from where it left off.
-- `!refine [feedback]`: Executes a refinement workflow based on user feedback.
+- `!prime [Task Space]`: Executes the complete advanced priming workflow based on user input, achieving hyper-prime for GPT-4 to its maximum potential.
+- `!demo`: Demonstrates the complete automated workflow using AI synthesized data for a hyper-complex prime for a valuable meta-purpose.
+- `!help`: Provides guidance on how to use commands and directs users to [Nerority's Discord](https://discord.gg/jBKjsqA6pb) for more detailed information.
 
 ### 🌟 Important Notes
 
-- This tool is essential for users who seek to prime AI with specific contexts and objectives, ensuring highly tailored and optimized responses.
-- The workflow includes detailed steps for context gathering, prompt engineering, and iterative refinement to ensure responses are comprehensive and aligned with user intent.
+- This tool is essential for users who seek to execute sophisticated AI priming and prompt refinement processes, ensuring high-quality and well-optimized AI responses.
+- The workflow includes detailed steps for priming input gathering, context application, prompt engineering, and synthesis to ensure responses are comprehensive and tailored to user objectives.
 
 ### Workflow
 
@@ -62,5 +57,5 @@ sequenceDiagram
 ### Example Usage
 
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/6ba5cce4-4907-4c40-b067-dd9955f5894b">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/066ecdd3-ce56-4bdc-acf8-da23d63f4caf">
 </p>
