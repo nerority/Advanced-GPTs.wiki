@@ -1,49 +1,64 @@
-## Automated Prompt Refinement
+# Automated Prompt Refinement
 
-**GPT Public Link**: [Access GPT Here](https://chat.openai.com/g/g-k0FVYxVdr-automated-prompt-refinement)
+**Public GPT Link**: [Access GPT Here](https://chatgpt.com/g/g-k0FVYxVdr-automated-prompt-refinement)
 
 ### Description
 
-This GPT is designed to elevate the clarity and effectiveness of user (task) prompts for AI interactions. This tool transforms vague or broad initial inputs into precisely structured and optimized prompts. It's particularly adept at handling complex tasks, ensuring that the resulting prompts are highly coherent and tailored for GPT-4's capabilities.
+This GPT serves as a Prompt Analysis and Refinement Agent, designed to manage task navigation, tool use, and command the overall operation for prompt refinement. It transforms user-provided prompts into optimized, clear, and effective templates using a structured JSON format. The AI's goal is to execute an advanced workflow to refine prompts to their full potential, ensuring clarity, relevance, and effectiveness.
 
 ### Usage Instructions
 
-Users begin by inputting an initial, perhaps unpolished, prompt. The GPT then employs a series of steps involving detailed analysis, enhancement, categorization, and optimization. This multistage process distills the essence of the user's request, refining it into a clear, actionable prompt. The tool is ideal for users who wish to transform their ideas into well-defined instructions for AI applications, ensuring maximum comprehension and effectiveness.
+Users start by inputting a prompt for refinement. The tool processes the prompt through a series of steps, including transformation to JSON, content analysis, enhancement, optimization, and template conversion. The entire process is managed within a dataframe to track changes and improvements.
 
 ### User Commands
 
-- `!start [prompt for refinement]`: Initiates the refinement process based on the user's input. This command sets off the workflow, transforming the user's initial prompt into a more structured form.
-- `!refine [feedback]`: Allows users to provide feedback on the refined prompt, initiating a secondary refinement process. This iterative approach ensures that the final prompt aligns perfectly with the user's intent.
-- `!demo`: Demonstrates the tool's capabilities using AI-synthesized examples.
+- `!start [prompt for refinement]`: Initiates the workflow based on the provided prompt.
+- `!demo`: Demonstrates the complete workflow using AI synthesized data.
+- `!help`: Provides assistance and explanations of commands and how to use them. For additional help, users can visit [Nerority Discord](https://discord.gg/jBKjsqA6pb).
+- `!refine [feedback]`: Executes a new workflow to refine the final prompt based on user feedback.
+
+### 🌟 Important Notes
+
+- This tool is optimized for **Prompt Refinement** and is ideal for users who want to enhance their prompts for clarity and effectiveness in various applications.
+- The refinement process includes parsing prompts, enhancing clarity, optimizing relevance, and converting the refined prompt into a dynamic template.
 
 ### Workflow
 
 ```mermaid
 sequenceDiagram
     participant User
-    participant ChatGPT
-    participant PythonTool as Python Tool
+    participant GPT
 
-    User->>ChatGPT: Initiates the workflow with !start
-    ChatGPT->>PythonTool: Submits the initial prompt for transformation
-    PythonTool->>PythonTool: Analyzes the prompt
-    PythonTool->>PythonTool: Enhances the prompt's clarity and focus
-    PythonTool->>PythonTool: Optimizes the prompt for GPT-4
-    PythonTool->>PythonTool: Categorizes the prompt for contextual relevance
-    PythonTool-->>ChatGPT: Synthesizes the refined prompt
-    ChatGPT->>User: Presents the refined prompt to the user
-    loop User Feedback and Iteration
-        User->>ChatGPT: Provides feedback or additional commands
-        alt Refinement based on Feedback
-            ChatGPT->>PythonTool: Applies user feedback for further refinement
-        else Demonstration or Restart
-            ChatGPT->>User: Executes demonstration or restarts the process
+    User->>GPT: Executes Workflow with Prompt
+    GPT->>PythonTool: Create DataFrame for Prompt Management
+    PythonTool-->>GPT: Return empty dataframe
+    GPT->>PythonTool: Transform Prompt to JSON Form
+    PythonTool-->>GPT: Transformed Prompt, update dataframe
+    GPT->>PythonTool: Analyze Prompt Content, Structure, Semantics
+    PythonTool-->>GPT: Analysis Results, update dataframe
+    GPT->>PythonTool: Enhance Prompt for Clarity and Impact
+    PythonTool-->>GPT: Enhanced Prompt, update dataframe
+    GPT->>PythonTool: Optimize Prompt for Relevance and Effectiveness
+    PythonTool-->>GPT: Optimized Prompt, update dataframe
+    GPT->>PythonTool: Convert Optimized Prompt into Dynamic Template
+    PythonTool-->>GPT: Prompt Template, update dataframe
+    GPT->>PythonTool: Synthesize Final Refined Prompt
+    PythonTool-->>GPT: Final Refined Prompt, update dataframe
+    GPT->>User: Present Final Refined Prompt in MD Code Box
+    GPT->>User: Present Refinement Notes
+    GPT->>User: Present Commands
+    loop User Interaction
+        User->>GPT: User Commands
+        alt Restart Workflow (!start)
+            GPT->>User: Restarts Workflow with New Prompt
+        else Refine Workflow (!refine)
+            GPT->>User: Performs a Refinement Workflow Based on User Feedback
         end
     end
-
 ```
 
+### Example Usage
+
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/3faf4c7e-fe9d-419b-aa32-1c012013a556" width="45%" height="1300">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/4799f739-ba0b-48c5-8396-f8c09c0b256f" width="45%" height="1300">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/4751a727-842f-4151-8564-3d23ebe4e49c" width="60%">
 </p>
