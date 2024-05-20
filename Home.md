@@ -4,17 +4,12 @@
 
 *Access links, usage instructions, and guides can be found on each GPT’s respective page.*
 
+---
+
 ### Master GPTs
 
 - [Nerority Swarm: Meta-Sequence Optimizer](https://github.com/nerority/Advanced-GPTs/wiki/AI-%E2%80%90-Nerority-AI:-Meta%E2%80%90Sequence-Optimizer)
-
-### Prompt Engineering
-
-- [Advanced Meta-Prompt Engineer](https://github.com/nerority/Advanced-GPTs/wiki/PE-%E2%80%90-Meta%E2%80%90Prompt-Engineer)
-- [Automated Prompt Refinement](https://github.com/nerority/Advanced-GPTs/wiki/PE-%E2%80%90-Prompt-Refinement)
-- [Custom Agent Meta-Program Generator](https://github.com/nerority/Advanced-GPTs/wiki/PE-%E2%80%90-GPT%E2%80%904-Custom-Agent-Meta%E2%80%90Program-Creator)
-- [Prompt Example Curator](https://github.com/nerority/Advanced-GPTs/wiki/PE-%E2%80%90-Prompt-Optimization-and-Example-Curator)
-- [Universal Prompt Classification & Refinement](https://github.com/nerority/Advanced-GPTs/wiki/PE-%E2%80%90-Anthropic-Prompt-Refiner)
+- [Advanced AI Priming](https://github.com/nerority/Advanced-GPTs/wiki/AI-%E2%80%90-Advanced-AI-Priming)
 
 ### Business
 
@@ -40,7 +35,7 @@
 - [Advanced Pedagogical Conversation AI](https://github.com/nerority/Advanced-GPTs/wiki/EDU-%E2%80%90-Adv.-Pedagogical-Conversation-AI)
 - [Botanical Growth Cycle Visualizer](https://github.com/nerority/Advanced-GPTs/wiki/EDU-%E2%80%90-Botanical-Growth-Cycle-Visualizer)
 
-## Emergent Exploration
+### Emergent Exploration
 
 - [Advanced Topic Synthesis](https://github.com/nerority/Advanced-GPTs/wiki/KREP-%E2%80%90-Advanced-Topic-Synthesis)
 - [Hierarchical Topic Exploration](https://github.com/nerority/Advanced-GPTs/wiki/KREP-%E2%80%90-Hierarchical-Topic-Exploration)
@@ -54,6 +49,15 @@
 
 - [Semantic Progression Modeling](https://github.com/nerority/Advanced-GPTs/wiki/KE-%E2%80%90-Semantic-Progression-Modeling)
 - [Mind Map Architect with Markmap](https://github.com/nerority/Advanced-GPTs/wiki/KREP-%E2%80%90-Mind-Map-Architect)
+
+### Prompt Engineering
+
+- [Advanced Meta-Prompt Engineer](https://github.com/nerority/Advanced-GPTs/wiki/PE-%E2%80%90-Meta%E2%80%90Prompt-Engineer)
+- [Automated Prompt Categorization](https://github.com/nerority/Advanced-GPTs/wiki/PE-%E2%80%90-Automated-Prompt-Categorization)
+- [Automated Prompt Refinement](https://github.com/nerority/Advanced-GPTs/wiki/PE-%E2%80%90-Prompt-Refinement)
+- [Custom Agent Meta-Program Generator](https://github.com/nerority/Advanced-GPTs/wiki/PE-%E2%80%90-GPT%E2%80%904-Custom-Agent-Meta%E2%80%90Program-Creator)
+- [Prompt Example Curator](https://github.com/nerority/Advanced-GPTs/wiki/PE-%E2%80%90-Prompt-Optimization-and-Example-Curator)
+- [Universal Prompt Classification & Refinement](https://github.com/nerority/Advanced-GPTs/wiki/PE-%E2%80%90-Anthropic-Prompt-Refiner)
 
 ### Role-playing
 
