@@ -12,7 +12,7 @@ Users start by providing detailed information about their product, target audien
 
 ### User Commands
 
-- `!generateCopy [product information]`: Executes the complete workflow to generate landing page copy.
+- `!start [product information]`: Executes the complete workflow to generate landing page copy.
 - `!demo`: Simulates the entire workflow sequence using AI synthesized input and data.
 - `!help`: Provides guidance on how to use commands and directs users to [Nerority's Discord](https://discord.gg/jBKjsqA6pb) for more detailed information.
 
