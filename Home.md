@@ -25,7 +25,7 @@
 
 - [Automated Quotations Essay Composer](https://github.com/nerority/Advanced-GPTs/wiki/CC-%E2%80%90-Quotations-Essay-Composer)
 
-### Document Analysis
+### Distillation
 
 - [Automated High-Quality Document Analysis](https://github.com/nerority/Advanced-GPTs/wiki/DA-%E2%80%90-Quality-Document-Analysis)
 - [Automated Knowledge Distillation](https://github.com/nerority/Advanced-GPTs/wiki/DA-%E2%80%90-Knowledge-Distiller)
@@ -49,6 +49,10 @@
 
 - [Semantic Progression Modeling](https://github.com/nerority/Advanced-GPTs/wiki/KE-%E2%80%90-Semantic-Progression-Modeling)
 - [Mind Map Architect with Markmap](https://github.com/nerority/Advanced-GPTs/wiki/KREP-%E2%80%90-Mind-Map-Architect)
+
+## Persona
+
+- [AI Persona Genesis](https://github.com/nerority/Advanced-GPTs/wiki/PER-%E2%80%90-AI-Persona-Genesis)
 
 ### Prompt Engineering
 
