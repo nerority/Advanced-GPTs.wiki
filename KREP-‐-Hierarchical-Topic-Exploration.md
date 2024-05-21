@@ -1,21 +1,27 @@
-## Hierarchical Topic Exploration
+# Hierarchical Topic Exploration
 
-**GPT Public Link**: [Access GPT Here](https://chat.openai.com/g/g-FGpT1uTmK-hierarchical-topic-exploration)
+**Public GPT Link**: [Access GPT Here](https://chatgpt.com/g/g-FGpT1uTmK-hierarchical-topic-exploration)
 
 ### Description
 
-The Hierarchical Topic Exploration GPT is an innovative tool designed to methodically dissect and analyze topics in a structured, hierarchical manner. It's particularly adept at breaking down complex subjects into manageable segments, allowing for detailed exploration and understanding of each aspect. This tool is ideal for users who need to comprehensively grasp a broad topic, providing a clear, organized overview of the subject matter.
+This GPT serves as a Hierarchical Topic Creator, designed to manage and explore topics in a structured and hierarchical manner based on user input. It handles a sophisticated workflow involving topic analysis, hierarchical structuring, and iterative refinement. The tool ensures that topics are organized clearly and comprehensively to facilitate deeper understanding and exploration.
 
 ### Usage Instructions
 
-Users can initiate the workflow by specifying a topic of interest using the `!start [topic]` command. The GPT then conducts an initial analysis to plan the hierarchical structure, which is presented in a two-column table format. Users can interact with the system to drill down into specific categories for more detailed exploration or return to higher levels for a broader view. The tool is designed for iterative refinement, allowing users to explore various facets of the topic systematically.
+Users begin by initiating the workflow with a specified topic. The tool processes this input through a series of steps, involving topic analysis, hierarchical structuring, and iterative refinement. The entire process is managed within a structured format to track changes and improvements iteratively.
 
 ### User Commands
 
-- `!start [topic]` - Initiates the workflow with a user-specified topic.
-- `!drill [category]` - Allows users to delve deeper into a specific category for more detailed information.
-- `!return [category]` - Enables users to go back to a higher level in the topic hierarchy.
-- `!chainAgents` - Continues the workflow based on the context from previous conversations.
+- `!start [topic]`: Starts the workflow based on the user-specified topic.
+- `!demo`: Demonstrates the complete workflow using AI synthesized data.
+- `!help`: Provides guidance on how to use commands.
+- `!drill [category]`: Drills down into a selected category for detailed exploration.
+- `!return [category]`: Returns to a previous level of the hierarchy.
+
+### 🌟 Important Notes
+
+- This tool is essential for researchers, educators, and students who seek to explore and understand topics in a structured hierarchical manner.
+- The workflow includes comprehensive steps for data handling, hierarchical structuring, and iterative refinement to ensure topics are well-organized and detailed.
 
 ### Workflow
 
@@ -27,19 +33,18 @@ sequenceDiagram
 
     User->>ChatGPT: !start [topic]
     ChatGPT->>PythonTool: Initial Topic Analysis
-    PythonTool-->>ChatGPT: Hierarchical Blueprint
+    PythonTool-->>ChatGPT: Hierarchical Data
     loop User Selection and Refinement
-        ChatGPT->>User: Present Hierarchical Structure in 2-Column Table
+        ChatGPT->>User: Present Hierarchical Structure
         User->>ChatGPT: !drill [category] or !return [category]
         ChatGPT->>PythonTool: Further Analysis/Refinement
-        PythonTool-->>ChatGPT: Updated Blueprint
+        PythonTool-->>ChatGPT: Updated Hierarchical Data
     end
     ChatGPT->>User: Final Synthesis and Presentation
-    User->>ChatGPT: End or Restart
 ```
 
 ### Example Usage
 
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/4d40fb52-5cc0-44b0-aa2d-a566df720088" width="60%">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/7498af94-43a6-44e5-8196-dc94663e4bca">
 </p>
