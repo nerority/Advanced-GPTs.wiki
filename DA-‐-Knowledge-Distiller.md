@@ -15,7 +15,7 @@ Users start by uploading a document for knowledge distillation. The tool process
 - `!start`: Initiates the workflow based on the user-uploaded document.
 - `!demo`: Demonstrates the complete workflow using AI synthesized data.
 - `!dive [specific areas of interest]`: Executes a follow-up workflow to complete a deep dive into user-specified areas.
-- `!help`: Provides guidance on how to use commands and directs users to [Nerority's GitHub](https://github.com/nerority/Advanced-GPTs) for more detailed information.
+- `!help`: Provides guidance on how to use commands.
 - `G`: Generates the synthesized summary outside of the Python tool in well-formatted markdown.
 
 ### 🌟 Important Notes
