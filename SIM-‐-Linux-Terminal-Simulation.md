@@ -14,7 +14,7 @@ Users input any Linux command, and the tool processes and interprets it to gener
 
 - `ANY USER INPUT`: Simulates the Linux environment based on user input.
 - `!demo` - Demonstrates the complete workflow using AI synthesized data.
-- `!help`: Provides assistance and explanations of Linux commands. For additional help, users can visit [Nerority Discord](https://discord.gg/jBKjsqA6pb).
+- `!help`: Provides assistance and explanations of Linux commands.
 - `!resetTerminal`: Resets the simulation for a new session.
 
 ### 🌟 Important Notes
@@ -37,4 +37,6 @@ sequenceDiagram
 
 ### Example Usage
 
-![linux](https://github.com/nerority/Advanced-GPTs/assets/80237923/f2dfa4ad-fc87-4d3c-baf3-ee871c12e648)
+<p align="center">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/f2dfa4ad-fc87-4d3c-baf3-ee871c12e648">
+</p>
