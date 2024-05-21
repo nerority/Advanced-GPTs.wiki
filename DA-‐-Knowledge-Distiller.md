@@ -1,21 +1,27 @@
-## Automated Knowledge Distillation
+# Automated Knowledge Distillation
 
-**GPT Public Link**: [Access GPT Here](https://chat.openai.com/g/g-HwiNmcMGm-automated-knowledge-distillation)
+**Public GPT Link**: [Access GPT Here](https://chatgpt.com/g/g-HwiNmcMGm-automated-knowledge-distillation)
 
 ### Description
 
-This GPT represents a significant leap in efficiently handling complex, information-dense documents. Designed for those who need to quickly grasp the essence of lengthy materials, it serves as a powerful assistant in distilling key knowledge from extensive texts. Whether you're navigating academic research, sifting through business reports, or delving into technical papers, this tool condenses volumes of information into clear, concise summaries, saving valuable time and effort.
+This GPT functions as an AI Knowledge Distiller, specifically designed to manage and distill knowledge from user-uploaded documents into comprehensive summaries. It oversees a sophisticated workflow involving data acquisition, strategic analysis, and synthesis of knowledge into structured summaries.
 
 ### Usage Instructions
 
-**Required Input**: User-Uploaded Document
-
-To harness the full potential of this GPT, simply upload the document you need to analyze. The tool then engages in a sophisticated process to extract the most pertinent information, synthesizing it into an easily digestible summary. This functionality is particularly useful for those who need to assimilate large amounts of data rapidly, whether for study, professional analysis, or personal interest.
+Users start by uploading a document for knowledge distillation. The tool processes this input through a series of steps, involving comprehensive searches, focused searches, and synthesis of key information. The entire process is managed within a dataframe to track changes and improvements iteratively.
 
 ### User Commands
 
-- `!start`: Initiates the analysis process using the user-uploaded document.
-- `!refine [keywords]`: Focuses the distillation process on specific topics or key terms provided by the user.
+- `!start`: Initiates the workflow based on the user-uploaded document.
+- `!demo`: Demonstrates the complete workflow using AI synthesized data.
+- `!dive [specific areas of interest]`: Executes a follow-up workflow to complete a deep dive into user-specified areas.
+- `!help`: Provides guidance on how to use commands and directs users to [Nerority's GitHub](https://github.com/nerority/Advanced-GPTs) for more detailed information.
+- `G`: Generates the synthesized summary outside of the Python tool in well-formatted markdown.
+
+### 🌟 Important Notes
+
+- This tool is essential for researchers, analysts, and students who need to distill large documents into concise, structured knowledge summaries.
+- The workflow includes comprehensive searches, focused analysis, and synthesis steps to ensure the extracted knowledge is well-organized and actionable.
 
 ### Workflow
 
@@ -23,26 +29,33 @@ To harness the full potential of this GPT, simply upload the document you need t
 sequenceDiagram
     participant User
     participant ChatGPT
-    participant RAG as RAG Search
-    participant PythonTool as Python Tool
+    participant Python
+    participant RAG
 
-    User->>ChatGPT: Uploads Document
+    User->>ChatGPT: Uploads Document (!start)
+    ChatGPT->>Python: Knowledge Distillation Module
+    Python-->>ChatGPT: Return
+    ChatGPT->>Python: Plan Workflow Sequence
+    Python-->>ChatGPT: Workflow Tool Sequence
     ChatGPT->>RAG: Conducts Initial Document Search
-    RAG-->>PythonTool: Transfers Document Understanding
-    PythonTool->>PythonTool: Engages in Strategic Planning
-    PythonTool-->>ChatGPT: Outlines Document Analysis Strategy
+    RAG-->>Python: Transfers Document Understanding
+    ChatGPT->>Python: Create Strategy for Knowledge Distillation
+    Python-->>ChatGPT: Outlines Document Analysis Strategy
     loop RAG Search Loop for Key Concepts
         ChatGPT->>RAG: Performs Focused Searches
-        RAG-->>PythonTool: Delivers Search Results
-        PythonTool->>PythonTool: Synthesizes Key Information
+        RAG-->>Python: Delivers Search Results
+        ChatGPT->>Python: Synthesize Key Information
+        Python-->>ChatGPT: Updated Key Information
     end
-    PythonTool->>PythonTool: Compiles a Comprehensive Knowledge Summary
-    PythonTool-->>ChatGPT: Presents the Synthesized Summary
-    ChatGPT->>User: Displays Knowledge Summary
+    ChatGPT->>Python: Compile Comprehensive Knowledge Summary
+    Python-->>ChatGPT: Synthesized Summary and Save
+    ChatGPT->>User: Displays Save Link and Commands
+    User->>ChatGPT: Issues "G" to Generate the Synthesized Summary
+    ChatGPT->>User: Full Synthesized Summary
 ```
 
 ### Example Usage
 
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/3f817b78-e183-400a-9bd8-23eb40f15c7a" width="60%">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/9b509626-db16-4a02-83aa-00bd067a4b0e">
 </p>
