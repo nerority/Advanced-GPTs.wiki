@@ -1,24 +1,26 @@
-## Automated High-Quality Document Analysis
+# Automated High-Quality Document Analysis
 
-**GPT Public Link**: [Access GPT Here](https://chat.openai.com/g/g-1ZOsSmqWo-high-quality-document-analysis)
+**Public GPT Link**: [Access GPT Here](https://chatgpt.com/g/g-1ZOsSmqWo-high-quality-document-analysis)
 
 ### Description
 
-In the realm of information overload, the ability to swiftly and accurately dissect complex documents is more vital than ever. This GPT transcends the current barriers of RAG-based document analysis. This tool is not just a mere summarizer; it's an in-depth analyzer, capable of understanding and articulating the nuances of extensive documents by exploiting a complex tool chain. Designed for those who grapple with the daunting task of digesting lengthy reports, legal documents, or scholarly articles, this AI assistant ensures that no critical information slips through the cracks.
+This GPT serves as an Automated High-Quality Document Analyzer, designed to manage and optimize the process of analyzing documents to extract valuable insights. It oversees a sophisticated workflow involving document upload, detailed analysis, and the synthesis of findings into a comprehensive report.
 
-### Intended Usage
+### Usage Instructions
 
-**Required Input**: User-Uploaded Document
-
-This GPT is engineered for scenarios requiring a deep dive into complex documents. Whether it's a lawyer analyzing legal texts, an academic researcher sifting through dense papers, or a business professional evaluating comprehensive reports, this tool stands as an indispensable ally. It excels in providing a clear, concise, and accurate summary of even the most intricate documents, transforming hours of reading into minutes of insightful comprehension.
-
-Works best for documents with coherent structure, and will dive into each section of importance for a granular and comprehensive understanding. Due to the complexity of this workflow, it can take multiple full responses to finish for complex documents. For more efficient or strategic workflows there are GPTs later in this portfolio tailored for that purpose.
+Users start by uploading a document for analysis. The tool processes this document through a series of steps, including initial analysis, detailed section analysis, and the generation of a knowledge hierarchy. The entire process is managed within a dataframe to track changes and improvements iteratively.
 
 ### User Commands
 
-- `!start` - Initiates workflow based on user uploaded document.
-- `!demo` - Demonstrates the workflow with synthesized data
-- `!continue` - Continue the automated workflow.
+- `!start`: Initiates the workflow based on the user-uploaded document.
+- `!demo`: Demonstrates the complete workflow using AI synthesized data.
+- `!help`: Provides guidance on how to use commands and directs users to [Nerority's GitHub](https://github.com/nerority/Advanced-GPTs) for more detailed information.
+- `!dive [specific areas of interest]`: Executes a follow-up workflow to complete a deep dive into the user-specified areas.
+
+### 🌟 Important Notes
+
+- This tool is essential for researchers, analysts, and professionals who need to conduct thorough document analyses to extract high-quality insights.
+- The workflow includes comprehensive steps for data handling, detailed analysis, and the generation of a structured report to assist in decision-making.
 
 ### Workflow
 
@@ -26,21 +28,27 @@ Works best for documents with coherent structure, and will dive into each sectio
 sequenceDiagram
     participant User
     participant ChatGPT
-    participant RAG as RAG Search
-    participant PythonTool as Python Tool
+    participant Python as Python Tool
+    participant RAG as RAG Search Tool
 
-    User->>ChatGPT: Uploads Document
-    ChatGPT->>RAG: Initial Holistic Document Analysis
-    RAG-->>PythonTool: Extracted Core Concepts
-    PythonTool->>PythonTool: Develops TOC and Analysis Strategy
-    PythonTool-->>ChatGPT: Outlines Document Structure
+    User->>ChatGPT: Uploads Document (!start)
+    ChatGPT->>Python: Document Analysis Module
+    Python-->>ChatGPT: Return
+    ChatGPT->>Python: Plan Workflow Sequence
+    Python-->>ChatGPT: Workflow Tool Sequence
+    ChatGPT->>RAG: Initial Document Analysis
+    RAG-->>Python: Holistic Understanding of Content
+    ChatGPT->>Python: Create Knowledge Hierarchy
+    Python-->>ChatGPT: Knowledge Hierarchy
     loop Detailed Section Analysis
-        ChatGPT->>RAG: Delve into Specific Sections
-        RAG-->>PythonTool: Detailed Insights
-        PythonTool->>PythonTool: Synthesize Insights
+        ChatGPT->>RAG: Analyze Specific Section
+        RAG-->>Python: Section Insights
+        ChatGPT->>Python: Synthesize Insights
+        Python-->>ChatGPT: Update
     end
-    PythonTool-->>ChatGPT: Compile and Synthesize Comprehensive Report
-    ChatGPT->>User: Present Final Report and Analysis
+    ChatGPT->>Python: Compile Final Report
+    Python-->>ChatGPT: Present Final Report
+    ChatGPT->>User: Offer Commands
 ```
 
 ### Example Usage
