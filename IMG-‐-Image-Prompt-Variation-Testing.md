@@ -1,20 +1,26 @@
-### Automated DALL-E Prompt Variation Testing
+# Automated Image Prompt Variation Testing
 
-**GPT Public Link**: [Access GPT Here](https://chat.openai.com/g/g-bnG57Uv4J-automated-image-prompt-variation-testing)
+**Public GPT Link**: [Access GPT Here](https://chatgpt.com/g/g-bnG57Uv4J-automated-image-prompt-variation-testing)
 
 ### Description
 
-In the realm of creative AI applications, this GPT shines as an essential tool. It's engineered to unlock the full potential of DALL-E's image generation prowess through systematic prompt variation testing. This GPT automates the process of ideation and prompt refinement, enabling users to explore an expansive array of visual possibilities swiftly and efficiently. This should be an asset for artists, designers, and anyone looking to push the boundaries of AI-assisted visual creation.
+This GPT serves as an Image Prompt Variation Testing Agent, designed to manage and test variations of image prompts based on user descriptions. It handles a sophisticated workflow involving prompt synthesis, image generation, and user interaction for selecting preferred images. The tool ensures that a variety of image prompts are tested and presented to the user for optimal selection.
 
 ### Usage Instructions
 
-To harness this tool's capabilities, users simply need to input a base idea or image concept. The GPT then intelligently generates multiple DALL-E prompts, each designed to explore different facets or interpretations of the initial idea. The result is a collection of diverse images, providing a visual brainstorming session that can inspire further creative exploration or be used to refine the concept to its most effective visual representation.
+Users start by providing a description of the desired image. The tool processes this input through a series of steps, including prompt synthesis, image generation using DALL-E, and presenting the results to the user. The entire process is managed within a structured format to track changes and improvements iteratively.
 
 ### User Commands
 
-- `!start [description]`: Kickstarts the workflow with a user-defined description of the desired image.
-- `!demo`: Runs a demonstration using AI-synthesized data, showcasing the tool's capabilities.
-- `1-5`: Selects the preferred image from the generated batch, facilitating focused refinement or further exploration based on the chosen prompt.
+- `!start [description]`: Initiates the workflow based on the user's input.
+- `!demo`: Demonstrates the complete workflow using AI synthesized data.
+- `!help`: Provides guidance on how to use commands.
+- `X`: Indicates Picture #X as the user's favorite and executes a new workflow testing variations of this prompt.
+
+### 🌟 Important Notes
+
+- This tool is essential for artists, designers, and content creators who seek to explore various image prompts to find the best visual representation.
+- The workflow includes comprehensive steps for prompt synthesis, image generation, and user interaction to ensure optimal image selection.
 
 ### Workflow
 
@@ -22,24 +28,32 @@ To harness this tool's capabilities, users simply need to input a base idea or i
 sequenceDiagram
     participant User
     participant ChatGPT
-    participant PythonTool as Python Tool
-    participant DallE as DALL-E
+    participant Python
+    participant DALL-E
 
-    User->>ChatGPT: Initiates with !start [description]
-    ChatGPT->>PythonTool: Generates 5 Unique Prompts
-    loop Image Generation Loop
-        PythonTool->>DallE: Requests Image Generation for Each Prompt
-        DallE-->>ChatGPT: Returns Generated Images
+    User->>ChatGPT: Initiate workflow with description of desired image
+    ChatGPT->>Python: Generate 5 distinct prompts
+    Python-->>ChatGPT: Return 5 prompts
+    loop Image Generation Loop x5
+        ChatGPT->>DALL-E: Request image generation for each prompt
+        DALL-E-->>ChatGPT: Return generated image
     end
-    ChatGPT->>User: Presents Images and User Command Options
-    loop User Feedback Interaction
-        User->>ChatGPT: Selects Preferred Image or Inputs Other Commands
-        ChatGPT->>PythonTool: Refines or Expands on Selected Prompt
+    ChatGPT->>Python: Create data structure with prompts and images
+    Python-->>ChatGPT: Return populated structure
+    ChatGPT->>User: Display prompts and generated images
+    ChatGPT->>User: Present user command hotkeys
+    loop User Command Interaction
+        User->>ChatGPT: Select prompt or other commands
+        alt Selected Prompt
+            ChatGPT->>Python: Execute new workflow based on selected prompt
+        else Other Commands
+            ChatGPT->>User: Execute command action (e.g., new session, learn more, etc.)
+        end
     end
 ```
 
 ### Example Usage
 
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/6f79fdf1-bc3c-4be3-9e3a-97f1d50f8792" width="60%">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/6f79fdf1-bc3c-4be3-9e3a-97f1d50f8792">
 </p>
