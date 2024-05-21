@@ -1,37 +1,29 @@
-# **Mind Map Construction with Markmap**
+# Mind Map Architect
 
-**GPT Public Link**: [Access GPT Here](https://chatgpt.com/g/g-KzUByD91T-mind-map-constructor)
-
-**Visualization Tool**: https://markmap.js.org/repl
-
-### Purpose
-
-Iterative dynamic AI-driven mind map construction with Markmap formatting.
+**Public GPT Link**: [Access GPT Here](https://chatgpt.com/g/g-KzUByD91T-mind-map-constructor)
 
 ### Description
 
-Mind Map Construction with Markmap is an advanced AI-driven tool designed to assist users in creating detailed and structured mind maps. This tool leverages the power of AI to interpret user inputs and dynamically build mind maps using Markmap syntax. It's perfect for brainstorming, project planning, educational purposes, or any scenario where visual organization of ideas and concepts is beneficial.
+This AI serves as an Interactive Mind Map Construction Agent, designed to help users efficiently create and refine mind maps using Markmap syntax. It starts by creating a high-level skeleton based on user-provided topics or categories and iteratively refines sections of the mind map based on user commands. This facilitates a collaborative and dynamic mind mapping experience.
 
 ### Usage Instructions
 
-1. **Start by Specifying a Topic**: Use the `!start [topic/category]` command to initiate the mind map creation process. Provide a general topic or category to begin.
-2. **Review the Initial Skeleton**: The AI will present an initial wireframe of the mind map for your review. This skeleton will be comprehensive, covering multiple layers of the topic.
-3. **Interactive Refinement**: Use the `!drill [section]` command to expand specific sections. Provide specific subsections you wish to develop further.
-4. **Detailed Expansion**: For more detailed information, use the `!drillPop [section]` command. This will populate the selected section with detailed points.
-5. **Provide Feedback**: Use the `!feedback [comments]` command to give feedback on the mind map at any stage. The AI will use this to refine the map further.
-6. **Finalize Your Mind Map**: Once satisfied with the structure and content, use the `!finalize` command to complete the mind map.
+Users begin by specifying a topic or category for the mind map. The tool processes this input through a series of steps, creating an initial skeleton and refining it based on user feedback. The entire process is managed within a structured format to track changes and improvements iteratively.
 
-## User Commands
+### User Commands
 
-Input Commands:
-- `!start [topic/category]`: Initiate the mind map creation process with a specified topic or category.
-- `!demo` - Demonstrates the complete workflow for the user using AI decided and synthesized data.
-- `!drill [section]`: Command to expand or refine a specific section of the mind map.
+- `!start [topic/category]`: Initiates the mind map creation process with a specified topic or category.
+- `!demo`: Demonstrates the complete workflow using AI synthesized data.
 
-Follow-Up Commands:
-- `!drillPop [section]`: Drill down and additionally populate with detailed information.
-- `!feedback [comments]`: Provide feedback on the current state of the mind map for further refinement.
-- `!finalize`: Complete the mind mapping process and finalize the structure.
+Post Actions:
+- `!drill [section]`: Expands or refines a specific section of the mind map.
+- `!drillPop [section]`: Drills down and additionally populates with detailed information.
+- `!finalize`: Completes the mind mapping process and finalizes the structure.
+
+### 🌟 Important Notes
+
+- This tool is essential for educators, project managers, and creative thinkers who seek to create detailed and interactive mind maps.
+- The workflow includes comprehensive steps for initial skeleton creation, interactive refinement, and finalization to ensure the mind map is well-structured and detailed.
 
 ### Workflow
 
@@ -39,26 +31,37 @@ Follow-Up Commands:
 sequenceDiagram
     participant User
     participant ChatGPT
-    participant PythonTool as Python Tool
+    participant Python
 
-    User->>ChatGPT: Specifies Topic or Category with !start
-    ChatGPT->>PythonTool: Create Comprehensive Wireframe
+    User->>ChatGPT: Specifies Topic or Category (!start)
+    ChatGPT->>Python: Create Data Structure for Mind Map
+    Python-->>ChatGPT: Return initial structure
+    ChatGPT->>Python: Create High-Level Comprehensive Wireframe
+    Python-->>ChatGPT: Initial Comprehensive Wireframe
+    ChatGPT->>Python: Update Structure with Wireframe
+    Python-->>ChatGPT: Structure updated
     ChatGPT->>User: Present Wireframe Mind Map
-    ChatGPT->>User: Present Commands
+    ChatGPT->>User: Present Commands for Interactive Refinement
     loop Interactive Refinement
         User->>ChatGPT: !drill [section] or !drillPop [section]
-        ChatGPT->>PythonTool: Expand Section
-        PythonTool-->>ChatGPT: Updated Mind Map Section
+        ChatGPT->>Python: Expand Section with new Levels and Details
+        Python-->>ChatGPT: Updated Mind Map Section
+        ChatGPT->>Python: Update Structure with Refinements
+        Python-->>ChatGPT: Structure updated
         ChatGPT->>User: Present Updated Mind Map
         alt User Feedback
             User->>ChatGPT: !feedback [comments]
-            ChatGPT->>PythonTool: Refine Based on Feedback
-            PythonTool-->>ChatGPT: Updated Mind Map
+            ChatGPT->>Python: Refine Based on Feedback
+            Python-->>ChatGPT: Updated Mind Map
+            ChatGPT->>Python: Update Structure with Feedback Refinements
+            Python-->>ChatGPT: Structure updated
         end
-        ChatGPT->>User: Present Commands
+        ChatGPT->>User: Present Commands for Further Refinement
     end
     User->>ChatGPT: !finalize
-    ChatGPT->>User: Completed Mind Map
+    ChatGPT->>Python: Finalize and Save Completed Mind Map
+    Python-->>ChatGPT: Final Mind Map Data
+    ChatGPT->>User: Present Completed Mind Map
 ```
 
 ### Example Usage
