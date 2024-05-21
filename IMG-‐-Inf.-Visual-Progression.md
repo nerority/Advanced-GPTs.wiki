@@ -1,44 +1,35 @@
-## Automated Infinite Visual Progression with Fine-Grain Control
+# Automated Infinite Visualization Progression
 
-**GPT Public Link**: [Access GPT Here](https://chat.openai.com/g/g-2mCqBoLHD-infinite-chain-of-visualization-progression)
+**Public GPT Link**: [Access GPT Here](https://chatgpt.com/g/g-2mCqBoLHD-automated-infinite-visualization-progression)
 
 ### Description
 
-This GPT is an exciting innovation in the world of AI-driven visual creativity. Originally born as a slight meme, it has evolved into a robust tool that allows users to embark on an endless journey of visual progression. This GPT facilitates the generation of a series of images, each evolving based on user-defined parameters, such as the aspect to progress, direction, and progression rate.
+This GPT serves as an Automated Infinite Visualization Progression Agent, designed to manage and execute an infinite chain of visualization progressions based on user input. It handles a sophisticated workflow involving initial image generation, progressive visualization loops, and user command processing. The tool ensures that each progression builds upon the previous one, creating a seamless and continuous visual experience.
 
 ### Usage Instructions
 
-Utilize this GPT to explore the realms of endless visual possibilities. Start by defining the base image and the desired progression parameters. The GPT will generate a series of images, each iterating on the previous one according to your specifications. This tool is perfect for artists, redditors, designers, or anyone looking to explore a dynamic visual narrative.
+Users start by providing an initial command to generate the base image. The tool processes this input through a series of loops, each generating a progressively updated image based on the specified dimensions. The entire process is managed within a structured format to track changes and improvements iteratively.
 
 ### User Commands
 
-**Input Explanations**
+**Initial Commands**:
+- `!start [description of base image, dimension to progress]`: Starts the progression with the specified details.
+- `!advStart [description of base image, dimension to progress, direction, starting point, rate]`: Begins a more controlled progression with detailed specifications.
+- `!demo`: Demonstrates the complete workflow using AI synthesized data.
+- `!help`: Provides guidance on how to use commands.
 
-- **Base Image Description**: This should be a description of whatever aspects of the image you want to remain static. (E.g. normal image descriptions here)
-- **Dimension**: The aspect of the image that you want to progress over time. (E.g. Size, Gradually Taking over the World, Woman holding an increasing amount of bags, etc.)
-- **Direction**: The direction of the progression. (E.g. increasing, decreasing, etc. You can be creative here or keep it simple.)
-- **Starting Point**: This allows you to control the exact starting point of the progression. (E.g. If your base description is a man, your dimension is strength increasing, for the starting point you could set something like weak, or even strong to begin from that point)
-- **Rate**: This allows you to control the speed of the progression. (E.g. Slow, medium, fast, etc. Can be creative.)
+**Follow-Up Commands**:
+- `!addDimension [dimension, direction, starting point, progression rate]`: Adds a new dimension to the progression.
+- `!removeDimension [dimension]`: Removes an existing dimension from the progression.
+- `!invertDirection [dimension]`: Inverts the direction of progression for the specified dimension.
+- `!adjustRate [dimension, new progression rate]`: Adjusts the progression rate for the specified dimension.
+- `!updateBase [context]`: Updates the base image context.
+- `N`: Proceeds with the next set of 5 progressions.
 
-## User Commands
+### 🌟 Important Notes
 
-> **THESE COMMANDS START NEW INFINITE PROGRESSIONS, PICK ONE AND START**
-
-**Input**
-
-- `!start [description of base image, dimension to progress]` - Start the progression by adding your details with this command
-- `!advStart [description of base image, dimension to progress, direction, starting point, rate]` - Enter this command with any degree of detail filled out to begin a more controlled progression
-- `!demo` - Executes the workflow for AI synthesized data to demonstrate and test the workflow (random progression)
-- `!help` - Explain commands, directing users to https://discord.gg/jBKjsqA6pb for usage instructions, help, feedback, and other custom GPTs by Nerority
-
-**Control**
-
-- `!addDimension [dimension, direction, starting point, progression rate]`
-- `!removeDimension [dimension]`
-- `!invertDirection [dimension]`
-- `!adjustRate [dimension, new progression rate]`
-- `!updateBase [context]`
-- `N` - Proceed with the next set of 5 progressions.
+- This tool is essential for artists, designers, and creatives who seek to explore continuous visual progressions based on specific parameters.
+- The workflow includes comprehensive steps for initial image generation, progressive visualization loops, and user command processing to ensure seamless and high-quality visual outputs.
 
 ### Workflow
 
@@ -52,13 +43,13 @@ sequenceDiagram
     User->>ChatGPT: Inputs Commands (e.g., !start)
     ChatGPT->>DALL-E: Initial Image Generation
     DALL-E-->>ChatGPT: Initial Image
-    ChatGPT->>Python: Create dataframe for image progression
-    Python->>ChatGPT: Return empty dataframe
+    ChatGPT->>Python: Create structure for image progression
+    Python-->>ChatGPT: Return initial structure
     loop Progressive Visualization Loops
         ChatGPT->>DALL-E: Progress image in specified dimensions
         DALL-E-->>ChatGPT: Progressed image
-        ChatGPT->>Python: Update dataframe with progressed image
-        Python->>ChatGPT: Return updated dataframe
+        ChatGPT->>Python: Update progression structure with image
+        Python-->>ChatGPT: Return updated structure
     end
     ChatGPT-->>ChatGPT: Compile progression status
     ChatGPT->>User: Displays current progression status menu
@@ -70,5 +61,5 @@ sequenceDiagram
 ### Example Usage
 
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/b04fe5d8-f0b1-4d9c-8214-205b7ed776df" alt="First" width="60%">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/b04fe5d8-f0b1-4d9c-8214-205b7ed776df">
 </p>
