@@ -14,7 +14,7 @@ Users initiate the process by providing an educational topic. The AI then engage
 
 - `!topic [educational topic]`: Starts the workflow based on the specified educational topic.
 - `!demo`: Demonstrates the workflow using AI synthesized data.
-- `!help`: Provides command explanations and directs users to [Nerority's GitHub](https://github.com/nerority/Advanced-GPTs) for further assistance.
+- `!help`: Provides command explanations.
 - `!deep`: Executes a deeper dive into the current topic.
 - `!addTopic [educational topic]`: Adds an additional topic to be integrated into the current discussion.
 - `!changeTopic [educational topic]`: Starts a new workflow with a different topic.
