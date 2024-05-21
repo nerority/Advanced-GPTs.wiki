@@ -1,26 +1,52 @@
-## Universal Dynamic Visual Character Emulation
+# Character Emulation and Visualization
 
-**Public GPT Link**: [Access GPT Here](https://chat.openai.com/g/g-Zavh0M7SB-dynamic-visual-character-emulation)
+**Public GPT Link**: [Access GPT Here](https://chatgpt.com/g/g-Zavh0M7SB-dynamic-visual-character-emulation)
 
 ### Description
 
-This GPT is the ultimate roleplaying experience, with accurate emulations of any character or person in existence, all in a conversational style with dynamic and coherent visualizations. This role is centered around bringing characters from various series to life, not only through accurate speech and mannerism emulation but also by creating dynamic visual representations. The AI specializes in characters from popular media and culture, such as anime, historical figures, creatures, or even real people, focusing on providing users with an immersive and interactive experience.
+This GPT serves as a Character Visualization and Emulation Specialist, designed to embody characters from designated series (e.g., Naruto) and create visual depictions of them responding to user interactions. It handles a sophisticated workflow involving detailed character analysis, prompt creation for visualizations, and consistent character emulation. The tool ensures that the character's speech and mannerisms are accurately portrayed, while providing vivid visual representations.
 
 ### Usage Instructions
 
-To engage with the AI in this role, users should initiate the conversation by addressing the character they wish to interact with. The AI will then generate a visualization to start the scene and converse with you as the named character. The AI will continue the interaction by emulating the character’s dialogue and mannerisms, ensuring that each response is accompanied by a coherent and contextually relevant visual progression.
-
-1. Start by addressing a character or person to initiate the emulation.
-2. Interact with the character as you would in their narrative context.
-3. The AI will provide visualizations alongside character-specific responses.
+Users start by initiating an interaction with a character. The tool processes this input through a series of steps, including character analysis, creation of visual prompts, and continuous interaction with visual coherence. The entire process is managed within a structured format to track changes and improvements iteratively.
 
 ### User Commands
 
-- `Hi [character name]`: Begin interaction with a specific character. The AI will generate a visualization and respond in character.
-- `!random`: Engage with a randomly selected character for an unpredictable and varied experience.
+- `Hi [character name]`: Initiates the character emulation with enhanced visualization.
+- `!random`: Initiates character emulation for a randomly selected character.
+- `!help`: Provides guidance on how to use commands and directs users to [Nerority's Discord](https://discord.gg/jBKjsqA6pb) for more detailed information.
+
+### 🌟 Important Notes
+
+- This tool is essential for fans and creators who seek an interactive experience with their favorite characters, enhanced by accurate visual representations.
+- The workflow includes comprehensive steps for character analysis, prompt creation, and continuous interaction to ensure an engaging and immersive experience.
+
+### Workflow
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant ChatGPT
+    participant Python
+    participant DallE
+
+    User->>ChatGPT: Initiates Interaction (Hi [character])
+    ChatGPT->>Python: Analyze character and scene
+    Python-->>ChatGPT: Character and scene analysis
+    ChatGPT->>Python: Create data structure for prompts and images
+    Python-->>ChatGPT: Return initial structure
+    loop Character Visualization & Emulation
+        ChatGPT->>DallE: Send image prompt
+        DallE-->>ChatGPT: Return image
+        ChatGPT->>Python: Update data structure with prompt and image
+        Python-->>ChatGPT: Return updated structure
+        ChatGPT->>User: Emulate character and respond
+        User->>ChatGPT: Continue interaction
+    end
+```
 
 ### Example Usage
 
 <p align="center">
-  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/0a6b5eb0-35e5-4bc3-b553-27b1ad27f6dc" width="60%">
+  <img src="https://github.com/nerority/Advanced-GPTs/assets/80237923/0a6b5eb0-35e5-4bc3-b553-27b1ad27f6dc">
 </p>
