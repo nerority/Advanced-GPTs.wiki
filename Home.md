@@ -23,7 +23,8 @@
 
 ### Content Creation
 
-- [Automated Quotations Essay Composer](https://github.com/nerority/Advanced-GPTs/wiki/CC-%E2%80%90-Quotations-Essay-Composer)
+- [Automated Ultimate Article Writer](https://github.com/nerority/Advanced-GPTs/wiki/CC-%E2%80%90-Automated-Ultimate-Article-Writer)
+- [Quotations Essay Composer](https://github.com/nerority/Advanced-GPTs/wiki/CC-%E2%80%90-Quotations-Essay-Composer)
 
 ### Distillation
 
@@ -50,7 +51,7 @@
 - [Semantic Progression Modeling](https://github.com/nerority/Advanced-GPTs/wiki/KE-%E2%80%90-Semantic-Progression-Modeling)
 - [Mind Map Architect with Markmap](https://github.com/nerority/Advanced-GPTs/wiki/KREP-%E2%80%90-Mind-Map-Architect)
 
-## Persona
+### Persona
 
 - [AI Persona Genesis](https://github.com/nerority/Advanced-GPTs/wiki/PER-%E2%80%90-AI-Persona-Genesis)
 
@@ -69,6 +70,7 @@
 
 ### Simulations
 
+- [AI Research Simulator](https://github.com/nerority/Advanced-GPTs/wiki/SIM-%E2%80%90-AI-Research-Simulator)
 - [Linux Terminal Simulation](https://github.com/nerority/Advanced-GPTs/wiki/SIM-%E2%80%90-Linux-Terminal-Simulation)
 
 ### Task Management
