@@ -1,14 +1,14 @@
-# Anthropic Prompt to Ultimate Prompt Template Transformer
+# Universal Prompt Classifier and Optimizer
 
 **Public GPT Link**: [Access GPT Here](https://chatgpt.com/g/g-Tm5lWIDub-universal-prompt-classifier-and-optimizer)
 
 ### Description
 
-This GPT specializes in transforming Anthropic prompts by removing XML syntax and reconstructing them using the Nerority Master PB Prompt Schema. It acts as an expert in prompt engineering, creating model-agnostic, adaptable prompts that maximize the original intent while enhancing flexibility and effectiveness across different AI models.
+This GPT specializes in transforming prompts by classifying and reconstructing them using the Nerority Master Prompt Schema. It acts as an expert in prompt engineering, creating model-agnostic, adaptable prompts that maximize the original intent while enhancing flexibility and effectiveness across different AI models.
 
 ### Usage Instructions
 
-To use this GPT, provide an Anthropic prompt, and it will follow a structured workflow to analyze, transform, and reconstruct the prompt into a universal template. The process involves analyzing the prompt, creating a point-based response wireframe, and refining the prompt according to the Nerority Master PB Prompt Schema.
+To use this GPT, provide an prompt, and it will follow a structured workflow to analyze, transform, and reconstruct the prompt into a universal template. The process involves analyzing the prompt, creating a point-based response wireframe, and refining the prompt.
 
 ### User Commands
 
@@ -39,3 +39,7 @@ sequenceDiagram
     PythonTool-->>AI: Returns Master PB Prompt Template
     AI->>User: Presents Final Classification, Template and PBRW
 ```
+
+### Example
+
+![upe](https://github.com/nerority/Advanced-GPTs/assets/80237923/fed1fea1-4b90-46f4-ba1f-2cb2dc52dcc4)
