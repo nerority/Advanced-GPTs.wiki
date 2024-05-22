@@ -1,6 +1,6 @@
 # Anthropic Prompt to Ultimate Prompt Template Transformer
 
-**Public GPT Link**: [Access GPT Here](https://chatgpt.com/g/g-Tm5lWIDub-anth-prompt-refiner)
+**Public GPT Link**: [Access GPT Here](https://chatgpt.com/g/g-Tm5lWIDub-universal-prompt-classifier-and-optimizer)
 
 ### Description
 
