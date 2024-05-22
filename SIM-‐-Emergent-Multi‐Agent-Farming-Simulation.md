@@ -14,7 +14,7 @@ Users start by describing an event or scene they want to simulate. The tool proc
 
 - `!start [event/scene description]`: Initiates the workflow based on the user-specified event or scene.
 - `!demo`: Demonstrates a complete simulation round using AI synthesized input data.
-- `!help`: Provides guidance on how to use commands and directs users to [Nerority's GitHub](https://github.com/nerority/Advanced-GPTs) for more detailed information.
+- `!help`: Provides guidance on how to use commands.
 - `!restart [new event/scene description]`: Restarts the simulation with a new event or scene description.
 
 ### 🌟 Important Notes
